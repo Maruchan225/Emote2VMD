@@ -1,0 +1,4457 @@
+{
+  "profiles": {
+    "1": {
+      "type": "COPY_LOCATION",
+      "owner_space": "LOCAL",
+      "target_space": "LOCAL_OWNER_ORIENT",
+      "space_object": null,
+      "space_subtarget": "",
+      "influence": 1.0,
+      "head_tail": 0.0,
+      "use_bbone_shape": false,
+      "use_x": true,
+      "use_y": true,
+      "use_z": true,
+      "invert_x": false,
+      "invert_y": false,
+      "invert_z": false,
+      "use_offset": true
+    },
+    "2": {
+      "type": "COPY_ROTATION",
+      "owner_space": "LOCAL_WITH_PARENT",
+      "target_space": "LOCAL_WITH_PARENT",
+      "space_object": null,
+      "space_subtarget": "",
+      "influence": 1.0,
+      "use_x": true,
+      "use_y": true,
+      "use_z": true,
+      "invert_x": false,
+      "invert_y": false,
+      "invert_z": false,
+      "euler_order": "AUTO",
+      "mix_mode": "REPLACE",
+      "use_offset": false
+    },
+    "3": {
+      "type": "COPY_ROTATION",
+      "owner_space": "POSE",
+      "target_space": "POSE",
+      "space_object": null,
+      "space_subtarget": "",
+      "influence": 1.0,
+      "use_x": true,
+      "use_y": true,
+      "use_z": true,
+      "invert_x": false,
+      "invert_y": false,
+      "invert_z": false,
+      "euler_order": "AUTO",
+      "mix_mode": "REPLACE",
+      "use_offset": false
+    },
+    "5": {
+      "type": "COPY_TRANSFORMS",
+      "owner_space": "POSE",
+      "target_space": "POSE",
+      "space_object": null,
+      "space_subtarget": "",
+      "influence": 1.0,
+      "head_tail": 0.0,
+      "use_bbone_shape": false,
+      "remove_target_shear": false,
+      "mix_mode": "REPLACE"
+    },
+    "6": {
+      "type": "TRANSFORM",
+      "owner_space": "LOCAL",
+      "target_space": "LOCAL",
+      "space_object": null,
+      "space_subtarget": "",
+      "influence": 1.0,
+      "map_from": "ROTATION",
+      "map_to": "ROTATION",
+      "map_to_x_from": "X",
+      "map_to_y_from": "Y",
+      "map_to_z_from": "Z",
+      "use_motion_extrapolate": true,
+      "from_rotation_mode": "ZYX",
+      "to_euler_order": "XYZ",
+      "from_min_x": 0.0,
+      "from_min_y": 0.0,
+      "from_min_z": 0.0,
+      "from_max_x": 0.0,
+      "from_max_y": 0.0,
+      "from_max_z": 0.0,
+      "to_min_x": 0.0,
+      "to_min_y": 0.0,
+      "to_min_z": 0.0,
+      "to_max_x": 0.0,
+      "to_max_y": 0.0,
+      "to_max_z": 0.0,
+      "mix_mode": "ADD",
+      "from_min_x_rot": -3.1415927410125732,
+      "from_min_y_rot": -3.1415927410125732,
+      "from_min_z_rot": -3.1415927410125732,
+      "from_max_x_rot": 3.1415927410125732,
+      "from_max_y_rot": 3.1415927410125732,
+      "from_max_z_rot": 3.1415927410125732,
+      "to_min_x_rot": 3.1415927410125732,
+      "to_min_y_rot": 3.1415927410125732,
+      "to_min_z_rot": 3.1415927410125732,
+      "to_max_x_rot": -3.1415927410125732,
+      "to_max_y_rot": -3.1415927410125732,
+      "to_max_z_rot": -3.1415927410125732,
+      "mix_mode_rot": "AFTER",
+      "from_min_x_scale": 1.0,
+      "from_min_y_scale": 1.0,
+      "from_min_z_scale": 1.0,
+      "from_max_x_scale": 1.0,
+      "from_max_y_scale": 1.0,
+      "from_max_z_scale": 1.0,
+      "to_min_x_scale": 1.0,
+      "to_min_y_scale": 1.0,
+      "to_min_z_scale": 1.0,
+      "to_max_x_scale": 1.0,
+      "to_max_y_scale": 1.0,
+      "to_max_z_scale": 1.0,
+      "mix_mode_scale": "REPLACE"
+    },
+    "8": {
+      "type": "COPY_ROTATION",
+      "owner_space": "WORLD",
+      "target_space": "WORLD",
+      "space_object": null,
+      "space_subtarget": "",
+      "influence": 1.0,
+      "use_x": true,
+      "use_y": true,
+      "use_z": true,
+      "invert_x": false,
+      "invert_y": false,
+      "invert_z": false,
+      "euler_order": "AUTO",
+      "mix_mode": "REPLACE",
+      "use_offset": false
+    },
+    "12": {
+      "type": "COPY_ROTATION",
+      "owner_space": "LOCAL_WITH_PARENT",
+      "target_space": "LOCAL_WITH_PARENT",
+      "space_object": null,
+      "space_subtarget": "",
+      "influence": 1.0,
+      "use_x": true,
+      "use_y": true,
+      "use_z": true,
+      "invert_x": true,
+      "invert_y": true,
+      "invert_z": false,
+      "euler_order": "AUTO",
+      "mix_mode": "REPLACE",
+      "use_offset": false
+    },
+    "13": {
+      "type": "IK",
+      "owner_space": "WORLD",
+      "target_space": "WORLD",
+      "space_object": null,
+      "space_subtarget": "",
+      "influence": 1.0,
+      "iterations": 200,
+      "pole_target": null,
+      "pole_subtarget": "",
+      "pole_angle": 0.0,
+      "weight": 1.0,
+      "orient_weight": 1.0,
+      "chain_count": 2,
+      "use_tail": true,
+      "reference_axis": "BONE",
+      "use_location": true,
+      "lock_location_x": true,
+      "lock_location_y": true,
+      "lock_location_z": true,
+      "use_rotation": false,
+      "lock_rotation_x": true,
+      "lock_rotation_y": true,
+      "lock_rotation_z": true,
+      "use_stretch": true,
+      "ik_type": "COPY_POSE",
+      "limit_mode": "LIMITDIST_INSIDE",
+      "distance": 1.0
+    },
+    "14": {
+      "type": "LIMIT_ROTATION",
+      "owner_space": "LOCAL",
+      "target_space": "WORLD",
+      "space_object": null,
+      "space_subtarget": "",
+      "influence": 1.0,
+      "use_limit_x": true,
+      "use_limit_y": false,
+      "use_limit_z": false,
+      "min_x": 0.008726646192371845,
+      "min_y": 0.0,
+      "min_z": 0.0,
+      "max_x": 3.1415927410125732,
+      "max_y": 0.0,
+      "max_z": 0.0,
+      "euler_order": "AUTO",
+      "use_transform_limit": false,
+      "use_legacy_behavior": false
+    },
+    "16": {
+      "type": "IK",
+      "owner_space": "WORLD",
+      "target_space": "WORLD",
+      "space_object": null,
+      "space_subtarget": "",
+      "influence": 1.0,
+      "iterations": 15,
+      "pole_target": null,
+      "pole_subtarget": "",
+      "pole_angle": 0.0,
+      "weight": 1.0,
+      "orient_weight": 1.0,
+      "chain_count": 1,
+      "use_tail": true,
+      "reference_axis": "BONE",
+      "use_location": true,
+      "lock_location_x": true,
+      "lock_location_y": true,
+      "lock_location_z": true,
+      "use_rotation": false,
+      "lock_rotation_x": true,
+      "lock_rotation_y": true,
+      "lock_rotation_z": true,
+      "use_stretch": true,
+      "ik_type": "COPY_POSE",
+      "limit_mode": "LIMITDIST_INSIDE",
+      "distance": 1.0
+    },
+    "17": {
+      "type": "COPY_LOCATION",
+      "owner_space": "WORLD",
+      "target_space": "WORLD",
+      "space_object": null,
+      "space_subtarget": "",
+      "influence": 1.0,
+      "head_tail": 0.0,
+      "use_bbone_shape": false,
+      "use_x": true,
+      "use_y": true,
+      "use_z": true,
+      "invert_x": false,
+      "invert_y": false,
+      "invert_z": false,
+      "use_offset": true
+    },
+    "18": {
+      "type": "COPY_ROTATION",
+      "owner_space": "LOCAL_WITH_PARENT",
+      "target_space": "LOCAL_WITH_PARENT",
+      "space_object": null,
+      "space_subtarget": "",
+      "influence": 1.0,
+      "use_x": true,
+      "use_y": true,
+      "use_z": true,
+      "invert_x": false,
+      "invert_y": true,
+      "invert_z": true,
+      "euler_order": "AUTO",
+      "mix_mode": "REPLACE",
+      "use_offset": false
+    },
+    "19": {
+      "type": "COPY_LOCATION",
+      "owner_space": "WORLD",
+      "target_space": "WORLD",
+      "space_object": null,
+      "space_subtarget": "",
+      "influence": 1.0,
+      "head_tail": 0.0,
+      "use_bbone_shape": false,
+      "use_x": true,
+      "use_y": true,
+      "use_z": true,
+      "invert_x": false,
+      "invert_y": false,
+      "invert_z": false,
+      "use_offset": false
+    }
+  },
+  "stacks": {
+    "グルーブ": [
+      [
+        "1",
+        "F",
+        "pelvis",
+        "Fijo"
+      ]
+    ],
+    "腰": [
+      [
+        "2",
+        "F",
+        "spine_01",
+        "Mute"
+      ]
+    ],
+    "上半身": [
+      [
+        "2",
+        "F",
+        "spine_01",
+        "Muestra"
+      ]
+    ],
+    "上半身2": [
+      [
+        "3",
+        "F",
+        "spine_05",
+        "Fijo"
+      ]
+    ],
+    "首": [
+      [
+        "2",
+        "F",
+        "neck_01",
+        "Fijo"
+      ]
+    ],
+    "頭": [
+      [
+        "2",
+        "F",
+        "head",
+        "Fijo"
+      ]
+    ],
+    "肩.R": [
+      [
+        "2",
+        "F",
+        "clavicle_r",
+        "Fijo"
+      ]
+    ],
+    "肩C.R": [
+      [
+        "6",
+        "M",
+        "_shadow_肩C.R",
+        "Fijo"
+      ]
+    ],
+    "腕.R": [
+      [
+        "3",
+        "F",
+        "upperarm_r",
+        "Muestra"
+      ]
+    ],
+    "ひじ.R": [
+      [
+        "3",
+        "F",
+        "lowerarm_r",
+        "Fijo"
+      ]
+    ],
+    "手捩.R": [
+      [
+        "3",
+        "F",
+        "lowerarm_twist_01_r",
+        "Fijo"
+      ]
+    ],
+    "手首.R": [
+      [
+        "3",
+        "F",
+        "hand_r",
+        "Fijo"
+      ]
+    ],
+    "親指０.R": [
+      [
+        "8",
+        "F",
+        "thumb_01_r",
+        "Fijo"
+      ]
+    ],
+    "親指１.R": [
+      [
+        "8",
+        "F",
+        "thumb_02_r",
+        "Fijo"
+      ]
+    ],
+    "親指２.R": [
+      [
+        "8",
+        "F",
+        "thumb_03_r",
+        "Fijo"
+      ]
+    ],
+    "小指１.R": [
+      [
+        "8",
+        "F",
+        "pinky_01_r",
+        "Fijo"
+      ]
+    ],
+    "小指２.R": [
+      [
+        "8",
+        "F",
+        "pinky_02_r",
+        "Fijo"
+      ]
+    ],
+    "小指３.R": [
+      [
+        "8",
+        "F",
+        "pinky_03_r",
+        "Fijo"
+      ]
+    ],
+    "薬指１.R": [
+      [
+        "8",
+        "F",
+        "ring_01_r",
+        "Fijo"
+      ]
+    ],
+    "薬指２.R": [
+      [
+        "8",
+        "F",
+        "ring_02_r",
+        "Fijo"
+      ]
+    ],
+    "薬指３.R": [
+      [
+        "8",
+        "F",
+        "ring_03_r",
+        "Fijo"
+      ]
+    ],
+    "中指１.R": [
+      [
+        "8",
+        "F",
+        "middle_01_r",
+        "Fijo"
+      ]
+    ],
+    "中指２.R": [
+      [
+        "8",
+        "F",
+        "middle_02_r",
+        "Fijo"
+      ]
+    ],
+    "中指３.R": [
+      [
+        "8",
+        "F",
+        "middle_03_r",
+        "Fijo"
+      ]
+    ],
+    "人指１.R": [
+      [
+        "8",
+        "F",
+        "index_01_r",
+        "Fijo"
+      ]
+    ],
+    "人指２.R": [
+      [
+        "8",
+        "F",
+        "index_02_r",
+        "Fijo"
+      ]
+    ],
+    "人指３.R": [
+      [
+        "8",
+        "F",
+        "index_03_r",
+        "Fijo"
+      ]
+    ],
+    "肩.L": [
+      [
+        "2",
+        "F",
+        "clavicle_l",
+        "Fijo"
+      ]
+    ],
+    "肩C.L": [
+      [
+        "6",
+        "M",
+        "_shadow_肩C.L",
+        "Fijo"
+      ]
+    ],
+    "腕.L": [
+      [
+        "3",
+        "F",
+        "upperarm_l",
+        "Muestra"
+      ]
+    ],
+    "ひじ.L": [
+      [
+        "3",
+        "F",
+        "lowerarm_l",
+        "Fijo"
+      ]
+    ],
+    "手捩.L": [
+      [
+        "3",
+        "F",
+        "lowerarm_twist_01_l",
+        "Fijo"
+      ]
+    ],
+    "手首.L": [
+      [
+        "3",
+        "F",
+        "hand_l",
+        "Fijo"
+      ]
+    ],
+    "親指０.L": [
+      [
+        "8",
+        "F",
+        "thumb_01_l",
+        "Fijo"
+      ]
+    ],
+    "親指１.L": [
+      [
+        "8",
+        "F",
+        "thumb_02_l",
+        "Fijo"
+      ]
+    ],
+    "親指２.L": [
+      [
+        "8",
+        "F",
+        "thumb_03_l",
+        "Fijo"
+      ]
+    ],
+    "小指１.L": [
+      [
+        "8",
+        "F",
+        "pinky_01_l",
+        "Fijo"
+      ]
+    ],
+    "小指２.L": [
+      [
+        "8",
+        "F",
+        "pinky_02_l",
+        "Fijo"
+      ]
+    ],
+    "小指３.L": [
+      [
+        "8",
+        "F",
+        "pinky_03_l",
+        "Fijo"
+      ]
+    ],
+    "薬指１.L": [
+      [
+        "8",
+        "F",
+        "ring_01_l",
+        "Fijo"
+      ]
+    ],
+    "薬指２.L": [
+      [
+        "8",
+        "F",
+        "ring_02_l",
+        "Fijo"
+      ]
+    ],
+    "薬指３.L": [
+      [
+        "8",
+        "F",
+        "ring_03_l",
+        "Fijo"
+      ]
+    ],
+    "中指１.L": [
+      [
+        "8",
+        "F",
+        "middle_01_l",
+        "Fijo"
+      ]
+    ],
+    "中指２.L": [
+      [
+        "8",
+        "F",
+        "middle_02_l",
+        "Fijo"
+      ]
+    ],
+    "中指３.L": [
+      [
+        "8",
+        "F",
+        "middle_03_l",
+        "Fijo"
+      ]
+    ],
+    "人指１.L": [
+      [
+        "8",
+        "F",
+        "index_01_l",
+        "Fijo"
+      ]
+    ],
+    "人指２.L": [
+      [
+        "8",
+        "F",
+        "index_02_l",
+        "Fijo"
+      ]
+    ],
+    "人指３.L": [
+      [
+        "8",
+        "F",
+        "index_03_l",
+        "Fijo"
+      ]
+    ],
+    "_shadow_肩C.R": [
+      [
+        "5",
+        "M",
+        "_dummy_肩C.R",
+        "Fijo"
+      ]
+    ],
+    "_shadow_肩C.L": [
+      [
+        "5",
+        "M",
+        "_dummy_肩C.L",
+        "Fijo"
+      ]
+    ],
+    "下半身": [
+      [
+        "12",
+        "F",
+        "pelvis",
+        "Fijo"
+      ]
+    ],
+    "足.R": [
+      [
+        "2",
+        "F",
+        "thigh_r",
+        "Muestra"
+      ]
+    ],
+    "ひざ.R": [
+      [
+        "13",
+        "M",
+        "足ＩＫ.R",
+        "Resolver"
+      ],
+      [
+        "14",
+        "—",
+        "",
+        "Fijo"
+      ]
+    ],
+    "足首.R": [
+      [
+        "16",
+        "M",
+        "つま先ＩＫ.R",
+        "Fijo"
+      ],
+      [
+        "8",
+        "F",
+        "foot_r",
+        "Fijo"
+      ]
+    ],
+    "足.L": [
+      [
+        "2",
+        "F",
+        "thigh_l",
+        "Muestra"
+      ]
+    ],
+    "ひざ.L": [
+      [
+        "13",
+        "M",
+        "足ＩＫ.L",
+        "Resolver"
+      ],
+      [
+        "14",
+        "—",
+        "",
+        "Fijo"
+      ]
+    ],
+    "足首.L": [
+      [
+        "16",
+        "M",
+        "つま先ＩＫ.L",
+        "Fijo"
+      ],
+      [
+        "8",
+        "F",
+        "foot_l",
+        "Fijo"
+      ]
+    ],
+    "足ＩＫ.R": [
+      [
+        "17",
+        "F",
+        "foot_r",
+        "Fijo"
+      ],
+      [
+        "18",
+        "F",
+        "foot_r",
+        "Fijo"
+      ]
+    ],
+    "つま先ＩＫ.R": [
+      [
+        "19",
+        "F",
+        "ball_r",
+        "Muestra"
+      ],
+      [
+        "8",
+        "F",
+        "ball_r",
+        "Fijo"
+      ]
+    ],
+    "足ＩＫ.L": [
+      [
+        "17",
+        "F",
+        "foot_l",
+        "Fijo"
+      ],
+      [
+        "18",
+        "F",
+        "foot_l",
+        "Fijo"
+      ]
+    ],
+    "つま先ＩＫ.L": [
+      [
+        "19",
+        "F",
+        "ball_l",
+        "Muestra"
+      ],
+      [
+        "8",
+        "F",
+        "ball_l",
+        "Fijo"
+      ]
+    ]
+  },
+  "export": {
+    "全ての親": "全ての親",
+    "センター": "センター",
+    "グルーブ": "グルーブ",
+    "腰": "腰",
+    "上半身": "上半身",
+    "上半身2": "上半身2",
+    "首": "首",
+    "頭": "頭",
+    "下半身": "下半身",
+    "足IK親.R": "右足IK親",
+    "足ＩＫ.R": "右足ＩＫ",
+    "つま先ＩＫ.R": "右つま先ＩＫ",
+    "足IK親.L": "左足IK親",
+    "足ＩＫ.L": "左足ＩＫ",
+    "つま先ＩＫ.L": "左つま先ＩＫ",
+    "足.R": "右足",
+    "ひざ.R": "右ひざ",
+    "足首.R": "右足首",
+    "足.L": "左足",
+    "ひざ.L": "左ひざ",
+    "足首.L": "左足首",
+    "肩.R": "右肩",
+    "腕.R": "右腕",
+    "腕捩.R": "右腕捩",
+    "ひじ.R": "右ひじ",
+    "手捩.R": "右手捩",
+    "手首.R": "右手首",
+    "親指０.R": "右親指０",
+    "親指１.R": "右親指１",
+    "親指２.R": "右親指２",
+    "小指１.R": "右小指１",
+    "小指２.R": "右小指２",
+    "小指３.R": "右小指３",
+    "薬指１.R": "右薬指１",
+    "薬指２.R": "右薬指２",
+    "薬指３.R": "右薬指３",
+    "中指１.R": "右中指１",
+    "中指２.R": "右中指２",
+    "中指３.R": "右中指３",
+    "人指１.R": "右人指１",
+    "人指２.R": "右人指２",
+    "人指３.R": "右人指３",
+    "肩.L": "左肩",
+    "腕.L": "左腕",
+    "腕捩.L": "左腕捩",
+    "ひじ.L": "左ひじ",
+    "手捩.L": "左手捩",
+    "手首.L": "左手首",
+    "親指０.L": "左親指０",
+    "親指１.L": "左親指１",
+    "親指２.L": "左親指２",
+    "小指１.L": "左小指１",
+    "小指２.L": "左小指２",
+    "小指３.L": "左小指３",
+    "薬指１.L": "左薬指１",
+    "薬指２.L": "左薬指２",
+    "薬指３.L": "左薬指３",
+    "中指１.L": "左中指１",
+    "中指２.L": "左中指２",
+    "中指３.L": "左中指３",
+    "人指１.L": "左人指１",
+    "人指２.L": "左人指２",
+    "人指３.L": "左人指３"
+  },
+  "target": {
+    "全ての親": {
+      "parent": null,
+      "tail": [
+        0.0,
+        0.0,
+        0.6399999856948853
+      ],
+      "matrix": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "use_connect": false,
+      "inherit_scale": "FULL",
+      "use_inherit_rotation": true,
+      "use_local_location": true,
+      "use_relative_parent": false,
+      "use_deform": true,
+      "roll": 0.0,
+      "edit_head": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "edit_tail": [
+        0.0,
+        0.0,
+        0.6399999856948853
+      ],
+      "pose": 0
+    },
+    "センター": {
+      "parent": "全ての親",
+      "tail": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "matrix": [
+        1.0,
+        0.0,
+        -1.5099580252808664e-07,
+        0.0,
+        1.5099580252808664e-07,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        -1.0,
+        0.0,
+        0.6399999856948853,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "use_connect": false,
+      "inherit_scale": "FULL",
+      "use_inherit_rotation": true,
+      "use_local_location": true,
+      "use_relative_parent": false,
+      "use_deform": true,
+      "roll": -1.5099580252808664e-07,
+      "edit_head": [
+        0.0,
+        0.0,
+        0.6399999856948853
+      ],
+      "edit_tail": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pose": 0
+    },
+    "グルーブ": {
+      "parent": "センター",
+      "tail": [
+        0.0,
+        0.0,
+        0.7679999470710754
+      ],
+      "matrix": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.6559999585151672,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "use_connect": false,
+      "inherit_scale": "FULL",
+      "use_inherit_rotation": true,
+      "use_local_location": true,
+      "use_relative_parent": false,
+      "use_deform": true,
+      "roll": 0.0,
+      "edit_head": [
+        0.0,
+        0.0,
+        0.6559999585151672
+      ],
+      "edit_tail": [
+        0.0,
+        0.0,
+        0.7679999470710754
+      ],
+      "pose": 0
+    },
+    "腰": {
+      "parent": "グルーブ",
+      "tail": [
+        0.0,
+        -0.02869914285838604,
+        1.006643533706665
+      ],
+      "matrix": [
+        -4.371138828673793e-08,
+        0.0,
+        -1.0,
+        0.0,
+        -0.7346598505973816,
+        -0.6784356236457825,
+        0.0,
+        0.020398704335093498,
+        -0.6784356236457825,
+        0.7346597909927368,
+        2.9802322387695312e-08,
+        0.9534767866134644,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "use_connect": false,
+      "inherit_scale": "FULL",
+      "use_inherit_rotation": true,
+      "use_local_location": true,
+      "use_relative_parent": false,
+      "use_deform": true,
+      "roll": -1.5707963705062866,
+      "edit_head": [
+        0.0,
+        0.020398704335093498,
+        0.9534767866134644
+      ],
+      "edit_tail": [
+        0.0,
+        -0.02869914285838604,
+        1.006643533706665
+      ],
+      "pose": 1
+    },
+    "上半身": {
+      "parent": "腰",
+      "tail": [
+        0.0,
+        -0.03713759779930115,
+        1.1118191480636597
+      ],
+      "matrix": [
+        0.006981239654123783,
+        7.567280135845067e-13,
+        -0.9999756217002869,
+        0.0,
+        -0.9990089535713196,
+        0.04395988583564758,
+        -0.006974522955715656,
+        -0.040974393486976624,
+        0.04395878314971924,
+        0.9990332126617432,
+        0.0003068943042308092,
+        1.024623990058899,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "use_connect": false,
+      "inherit_scale": "FULL",
+      "use_inherit_rotation": true,
+      "use_local_location": true,
+      "use_relative_parent": false,
+      "use_deform": true,
+      "roll": -1.5638149976730347,
+      "edit_head": [
+        0.0,
+        -0.04097439721226692,
+        1.024623990058899
+      ],
+      "edit_tail": [
+        0.0,
+        -0.03713759779930115,
+        1.1118191480636597
+      ],
+      "pose": 1
+    },
+    "上半身2": {
+      "parent": "上半身",
+      "tail": [
+        0.0,
+        -0.00879599992185831,
+        1.307140827178955
+      ],
+      "matrix": [
+        -7.497146725654602e-08,
+        1.7462298274040222e-10,
+        -1.0,
+        6.604687228985856e-14,
+        -0.9896361231803894,
+        0.14359833300113678,
+        4.190951585769653e-08,
+        -0.03713759407401085,
+        0.1435982882976532,
+        0.9896358847618103,
+        -1.0710209608078003e-08,
+        1.1118191480636597,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "use_connect": false,
+      "inherit_scale": "FULL",
+      "use_inherit_rotation": true,
+      "use_local_location": true,
+      "use_relative_parent": false,
+      "use_deform": true,
+      "roll": -1.5707963705062866,
+      "edit_head": [
+        0.0,
+        -0.03713759779930115,
+        1.1118191480636597
+      ],
+      "edit_tail": [
+        0.0,
+        -0.00879599992185831,
+        1.307140827178955
+      ],
+      "pose": 1
+    },
+    "首": {
+      "parent": "上半身2",
+      "tail": [
+        0.0,
+        -0.009471999481320381,
+        1.3757487535476685
+      ],
+      "matrix": [
+        -7.603051699334173e-08,
+        8.881784197001252e-16,
+        -1.0,
+        3.4530895504092385e-11,
+        -0.9999514818191528,
+        -0.009852603077888489,
+        4.371679906967074e-08,
+        -0.008795995265245438,
+        -0.009852617979049683,
+        0.9999513030052185,
+        6.318519041315085e-10,
+        1.307140827178955,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "use_connect": false,
+      "inherit_scale": "FULL",
+      "use_inherit_rotation": true,
+      "use_local_location": true,
+      "use_relative_parent": false,
+      "use_deform": true,
+      "roll": -1.5707963705062866,
+      "edit_head": [
+        0.0,
+        -0.00879599992185831,
+        1.307140827178955
+      ],
+      "edit_tail": [
+        0.0,
+        -0.009471999481320381,
+        1.3757487535476685
+      ],
+      "pose": 1
+    },
+    "頭": {
+      "parent": "首",
+      "tail": [
+        0.0,
+        -0.009471999481320381,
+        1.49574875831604
+      ],
+      "matrix": [
+        -7.602141494089665e-08,
+        0.0,
+        -1.0,
+        3.453095795413752e-11,
+        -1.0,
+        3.2748226034762175e-17,
+        4.371138828673793e-08,
+        -0.009471994824707508,
+        -1.6763806343078613e-08,
+        0.9999998807907104,
+        -1.172473229615889e-10,
+        1.3757487535476685,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "use_connect": false,
+      "inherit_scale": "FULL",
+      "use_inherit_rotation": true,
+      "use_local_location": true,
+      "use_relative_parent": false,
+      "use_deform": true,
+      "roll": -1.5707963705062866,
+      "edit_head": [
+        0.0,
+        -0.009471999481320381,
+        1.3757487535476685
+      ],
+      "edit_tail": [
+        0.0,
+        -0.009471999481320381,
+        1.49574875831604
+      ],
+      "pose": 1
+    },
+    "肩P.R": {
+      "parent": "上半身2",
+      "tail": [
+        -0.01879039965569973,
+        -0.011799201369285583,
+        1.3647552728652954
+      ],
+      "matrix": [
+        -7.602141494089665e-08,
+        -1.0592963839428648e-08,
+        -1.0,
+        -0.01879039965569973,
+        -1.0000001192092896,
+        1.4901161193847656e-08,
+        4.371138828673793e-08,
+        -0.011799195781350136,
+        -1.929843305641123e-17,
+        0.9999998807907104,
+        -1.0710209608078003e-08,
+        1.2847552299499512,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "use_connect": false,
+      "inherit_scale": "FULL",
+      "use_inherit_rotation": true,
+      "use_local_location": true,
+      "use_relative_parent": false,
+      "use_deform": true,
+      "roll": -1.5707963705062866,
+      "edit_head": [
+        -0.01879039965569973,
+        -0.011799201369285583,
+        1.2847552299499512
+      ],
+      "edit_tail": [
+        -0.01879039965569973,
+        -0.011799201369285583,
+        1.3647552728652954
+      ],
+      "pose": 1
+    },
+    "肩.R": {
+      "parent": "肩P.R",
+      "tail": [
+        -0.08748719841241837,
+        -0.010823200456798077,
+        1.2671687602996826
+      ],
+      "matrix": [
+        -0.057711564004421234,
+        -0.9686673879623413,
+        0.2415638267993927,
+        -0.01879039965569973,
+        -0.9836061596870422,
+        0.013762223534286022,
+        -0.17980524897575378,
+        -0.011799194850027561,
+        0.17084696888923645,
+        -0.24798020720481873,
+        -0.9535811543464661,
+        1.2847552299499512,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "use_connect": false,
+      "inherit_scale": "FULL",
+      "use_inherit_rotation": true,
+      "use_local_location": true,
+      "use_relative_parent": false,
+      "use_deform": true,
+      "roll": 3.071779489517212,
+      "edit_head": [
+        -0.01879039965569973,
+        -0.011799201369285583,
+        1.2847552299499512
+      ],
+      "edit_tail": [
+        -0.08748719841241837,
+        -0.010823200456798077,
+        1.2671687602996826
+      ],
+      "pose": 1
+    },
+    "肩C.R": {
+      "parent": "肩.R",
+      "tail": [
+        -0.08748719841241837,
+        -0.010823200456798077,
+        1.3471688032150269
+      ],
+      "matrix": [
+        1.0000001192092896,
+        -1.4901161193847656e-08,
+        8.568167686462402e-08,
+        -0.08748719841241837,
+        5.587935447692871e-08,
+        1.4901161193847656e-08,
+        -1.000000238418579,
+        -0.010823193937540054,
+        -2.2351741790771484e-07,
+        0.9999999403953552,
+        -8.940696716308594e-08,
+        1.2671687602996826,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "use_connect": false,
+      "inherit_scale": "FULL",
+      "use_inherit_rotation": true,
+      "use_local_location": true,
+      "use_relative_parent": false,
+      "use_deform": true,
+      "roll": 4.470348002882929e-08,
+      "edit_head": [
+        -0.08748719841241837,
+        -0.010823200456798077,
+        1.2671687602996826
+      ],
+      "edit_tail": [
+        -0.08748719841241837,
+        -0.010823200456798077,
+        1.3471688032150269
+      ],
+      "pose": 1
+    },
+    "腕.R": {
+      "parent": "肩C.R",
+      "tail": [
+        -0.26173678040504456,
+        -0.008179201744496822,
+        1.1338367462158203
+      ],
+      "matrix": [
+        0.049539025872945786,
+        -0.7941188812255859,
+        0.6057400703430176,
+        -0.08748719841241837,
+        -0.9951931238174438,
+        0.012049611657857895,
+        0.09718605130910873,
+        -0.01082319300621748,
+        -0.08447610586881638,
+        -0.6076425909996033,
+        -0.7897049188613892,
+        1.2671687602996826,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "use_connect": false,
+      "inherit_scale": "FULL",
+      "use_inherit_rotation": true,
+      "use_local_location": true,
+      "use_relative_parent": false,
+      "use_deform": true,
+      "roll": 2.391101121902466,
+      "edit_head": [
+        -0.08748719841241837,
+        -0.010823200456798077,
+        1.2671687602996826
+      ],
+      "edit_tail": [
+        -0.26173678040504456,
+        -0.008179201744496822,
+        1.1338367462158203
+      ],
+      "pose": 1
+    },
+    "腕捩.R": {
+      "parent": "腕.R",
+      "tail": [
+        -0.2555580735206604,
+        -0.006542643997818232,
+        1.1385645866394043
+      ],
+      "matrix": [
+        0.016061291098594666,
+        -0.7940145134925842,
+        -0.6076867580413818,
+        -0.1920369267463684,
+        0.9997954964637756,
+        0.020222561433911324,
+        2.041459083557129e-06,
+        -0.008160453289747238,
+        0.012287229299545288,
+        -0.6075623035430908,
+        0.7941768765449524,
+        1.1871695518493652,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "use_connect": false,
+      "inherit_scale": "FULL",
+      "use_inherit_rotation": true,
+      "use_local_location": true,
+      "use_relative_parent": false,
+      "use_deform": true,
+      "roll": -0.6531422734260559,
+      "edit_head": [
+        -0.1920369416475296,
+        -0.008160448633134365,
+        1.1871695518493652
+      ],
+      "edit_tail": [
+        -0.2555580735206604,
+        -0.006542643997818232,
+        1.1385645866394043
+      ],
+      "pose": 2
+    },
+    "ひじ.R": {
+      "parent": "腕捩.R",
+      "tail": [
+        -0.4153392016887665,
+        -0.011682400479912758,
+        1.0171823501586914
+      ],
+      "matrix": [
+        0.05435454100370407,
+        -0.7962391376495361,
+        0.6025353670120239,
+        -0.26173678040504456,
+        -0.9976542592048645,
+        -0.018159767612814903,
+        0.06599988788366318,
+        -0.008179206401109695,
+        -0.04160967469215393,
+        -0.6047092080116272,
+        -0.7953585386276245,
+        1.1338367462158203,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "use_connect": false,
+      "inherit_scale": "FULL",
+      "use_inherit_rotation": true,
+      "use_local_location": true,
+      "use_relative_parent": false,
+      "use_deform": true,
+      "roll": 2.4260077476501465,
+      "edit_head": [
+        -0.26173678040504456,
+        -0.008179201744496822,
+        1.1338367462158203
+      ],
+      "edit_tail": [
+        -0.4153392016887665,
+        -0.011682400479912758,
+        1.0171823501586914
+      ],
+      "pose": 1
+    },
+    "手捩.R": {
+      "parent": "ひじ.R",
+      "tail": [
+        -0.41759735345840454,
+        -0.011733902618288994,
+        1.0154671669006348
+      ],
+      "matrix": [
+        0.05435420572757721,
+        -0.7962386608123779,
+        0.6025359034538269,
+        -0.3538982570171356,
+        -0.9976543188095093,
+        -0.018159756436944008,
+        0.06599929928779602,
+        -0.010281126946210861,
+        -0.041609179228544235,
+        -0.6047096848487854,
+        -0.7953581809997559,
+        1.0638439655303955,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "use_connect": false,
+      "inherit_scale": "FULL",
+      "use_inherit_rotation": true,
+      "use_local_location": true,
+      "use_relative_parent": false,
+      "use_deform": true,
+      "roll": 2.4260077476501465,
+      "edit_head": [
+        -0.35389822721481323,
+        -0.010281121358275414,
+        1.0638439655303955
+      ],
+      "edit_tail": [
+        -0.41759735345840454,
+        -0.011733902618288994,
+        1.0154671669006348
+      ],
+      "pose": 2
+    },
+    "手首.R": {
+      "parent": "手捩.R",
+      "tail": [
+        -0.4493096172809601,
+        -0.009775200858712196,
+        0.9891992211341858
+      ],
+      "matrix": [
+        -0.6163741946220398,
+        -0.771122932434082,
+        0.15953779220581055,
+        -0.4153392016887665,
+        -0.3007565140724182,
+        0.04329312592744827,
+        -0.9527177810668945,
+        -0.011682406067848206,
+        0.7277557849884033,
+        -0.6352124810218811,
+        -0.2586049437522888,
+        1.0171823501586914,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "use_connect": false,
+      "inherit_scale": "FULL",
+      "use_inherit_rotation": true,
+      "use_local_location": true,
+      "use_relative_parent": false,
+      "use_deform": true,
+      "roll": -2.56563401222229,
+      "edit_head": [
+        -0.4153392016887665,
+        -0.011682400479912758,
+        1.0171823501586914
+      ],
+      "edit_tail": [
+        -0.4493096172809601,
+        -0.009775200858712196,
+        0.9891992211341858
+      ],
+      "pose": 1
+    },
+    "親指０.R": {
+      "parent": "手首.R",
+      "tail": [
+        -0.4390823245048523,
+        -0.04486960172653198,
+        0.9718753099441528
+      ],
+      "matrix": [
+        0.33386772871017456,
+        -0.4623867869377136,
+        0.8214200139045715,
+        -0.4199272096157074,
+        -0.8233119249343872,
+        -0.5673841834068298,
+        0.015249282121658325,
+        -0.021364806219935417,
+        0.45900958776474,
+        -0.6813759803771973,
+        -0.570120096206665,
+        1.0001024007797241,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "use_connect": false,
+      "inherit_scale": "FULL",
+      "use_inherit_rotation": true,
+      "use_local_location": true,
+      "use_relative_parent": false,
+      "use_deform": true,
+      "roll": 2.1485002040863037,
+      "edit_head": [
+        -0.4199272096157074,
+        -0.02136480249464512,
+        1.0001024007797241
+      ],
+      "edit_tail": [
+        -0.4390823245048523,
+        -0.04486960172653198,
+        0.9718753099441528
+      ],
+      "pose": 0
+    },
+    "親指１.R": {
+      "parent": "親指０.R",
+      "tail": [
+        -0.4508330821990967,
+        -0.05144515261054039,
+        0.958514928817749
+      ],
+      "matrix": [
+        0.48640844225883484,
+        -0.619475781917572,
+        0.6161627769470215,
+        -0.4390823245048523,
+        -0.87372887134552,
+        -0.3466494679450989,
+        0.34122124314308167,
+        -0.04486960917711258,
+        0.002214103937149048,
+        -0.7043318748474121,
+        -0.7098673582077026,
+        0.9718753099441528,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "use_connect": false,
+      "inherit_scale": "FULL",
+      "use_inherit_rotation": true,
+      "use_local_location": true,
+      "use_relative_parent": false,
+      "use_deform": true,
+      "roll": 1.919862151145935,
+      "edit_head": [
+        -0.4390823245048523,
+        -0.04486960172653198,
+        0.9718753099441528
+      ],
+      "edit_tail": [
+        -0.4508330821990967,
+        -0.05144515261054039,
+        0.958514928817749
+      ],
+      "pose": 1
+    },
+    "親指２.R": {
+      "parent": "親指１.R",
+      "tail": [
+        -0.46504104137420654,
+        -0.05817719176411629,
+        0.9436408281326294
+      ],
+      "matrix": [
+        0.4822176396846771,
+        -0.656464695930481,
+        0.5801036357879639,
+        -0.4508330821990967,
+        -0.8736205101013184,
+        -0.311047226190567,
+        0.374214768409729,
+        -0.05144516006112099,
+        -0.06521928310394287,
+        -0.6872431039810181,
+        -0.723493754863739,
+        0.958514928817749,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "use_connect": false,
+      "inherit_scale": "FULL",
+      "use_inherit_rotation": true,
+      "use_local_location": true,
+      "use_relative_parent": false,
+      "use_deform": true,
+      "roll": 1.9285887479782104,
+      "edit_head": [
+        -0.4508330821990967,
+        -0.05144515261054039,
+        0.958514928817749
+      ],
+      "edit_tail": [
+        -0.46504104137420654,
+        -0.05817719176411629,
+        0.9436408281326294
+      ],
+      "pose": 1
+    },
+    "小指１.R": {
+      "parent": "手首.R",
+      "tail": [
+        -0.48310160636901855,
+        0.011723198927938938,
+        0.9567871689796448
+      ],
+      "matrix": [
+        -0.6375116109848022,
+        -0.7692189812660217,
+        0.04337166249752045,
+        -0.46226876974105835,
+        -0.011497586965560913,
+        -0.0467892661690712,
+        -0.9988385438919067,
+        0.012990395538508892,
+        0.7703550457954407,
+        -0.6372696757316589,
+        0.020984649658203125,
+        0.9740463495254517,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "use_connect": false,
+      "inherit_scale": "FULL",
+      "use_inherit_rotation": true,
+      "use_local_location": true,
+      "use_relative_parent": false,
+      "use_deform": true,
+      "roll": -2.2741641998291016,
+      "edit_head": [
+        -0.46226876974105835,
+        0.012990398332476616,
+        0.9740464091300964
+      ],
+      "edit_tail": [
+        -0.48310160636901855,
+        0.011723198927938938,
+        0.9567871689796448
+      ],
+      "pose": 1
+    },
+    "小指２.R": {
+      "parent": "小指１.R",
+      "tail": [
+        -0.4932096004486084,
+        0.011178399436175823,
+        0.9497799277305603
+      ],
+      "matrix": [
+        -0.5639797449111938,
+        -0.8210293054580688,
+        0.0885317325592041,
+        -0.48310160636901855,
+        -0.0917392373085022,
+        -0.04425173997879028,
+        -0.9947993159294128,
+        0.011723197065293789,
+        0.8206771016120911,
+        -0.5691683292388916,
+        -0.05036342144012451,
+        0.956787109375,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "use_connect": false,
+      "inherit_scale": "FULL",
+      "use_inherit_rotation": true,
+      "use_local_location": true,
+      "use_relative_parent": false,
+      "use_deform": true,
+      "roll": -2.268928050994873,
+      "edit_head": [
+        -0.48310160636901855,
+        0.011723198927938938,
+        0.9567871689796448
+      ],
+      "edit_tail": [
+        -0.4932096004486084,
+        0.011178399436175823,
+        0.9497799277305603
+      ],
+      "pose": 1
+    },
+    "小指３.R": {
+      "parent": "小指２.R",
+      "tail": [
+        -0.5032171607017517,
+        0.009729982353746891,
+        0.9403983950614929
+      ],
+      "matrix": [
+        -0.6870965957641602,
+        -0.7255240082740784,
+        0.03890297934412956,
+        -0.4932096004486084,
+        0.05465862154960632,
+        -0.10500674694776535,
+        -0.9929683208465576,
+        0.011178397573530674,
+        0.7245074510574341,
+        -0.6801385283470154,
+        0.1118059903383255,
+        0.9497798681259155,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "use_connect": false,
+      "inherit_scale": "FULL",
+      "use_inherit_rotation": true,
+      "use_local_location": true,
+      "use_relative_parent": false,
+      "use_deform": true,
+      "roll": -2.268928050994873,
+      "edit_head": [
+        -0.4932096004486084,
+        0.011178399436175823,
+        0.9497799277305603
+      ],
+      "edit_tail": [
+        -0.5032171607017517,
+        0.009729982353746891,
+        0.9403983950614929
+      ],
+      "pose": 1
+    },
+    "薬指１.R": {
+      "parent": "手首.R",
+      "tail": [
+        -0.49381664395332336,
+        -0.0012950808741152287,
+        0.9536727666854858
+      ],
+      "matrix": [
+        -0.6582295894622803,
+        -0.7527455687522888,
+        0.010386213660240173,
+        -0.4689118564128876,
+        0.021563708782196045,
+        -0.03264293819665909,
+        -0.9992344379425049,
+        -0.00021508499048650265,
+        0.7525085210800171,
+        -0.6575013995170593,
+        0.03771859407424927,
+        0.9754263758659363,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "use_connect": false,
+      "inherit_scale": "FULL",
+      "use_inherit_rotation": true,
+      "use_local_location": true,
+      "use_relative_parent": false,
+      "use_deform": true,
+      "roll": -2.2671828269958496,
+      "edit_head": [
+        -0.4689118564128876,
+        -0.00021508097415789962,
+        0.9754263758659363
+      ],
+      "edit_tail": [
+        -0.49381664395332336,
+        -0.0012950808741152287,
+        0.9536727666854858
+      ],
+      "pose": 1
+    },
+    "薬指２.R": {
+      "parent": "薬指１.R",
+      "tail": [
+        -0.507507860660553,
+        -0.001727880910038948,
+        0.9420535564422607
+      ],
+      "matrix": [
+        -0.6472169160842896,
+        -0.762221097946167,
+        0.01136854849755764,
+        -0.49381664395332336,
+        0.010817719623446465,
+        -0.02409496158361435,
+        -0.9996511340141296,
+        -0.001295085297897458,
+        0.7622292637825012,
+        -0.6468679308891296,
+        0.023840220645070076,
+        0.9536727666854858,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "use_connect": false,
+      "inherit_scale": "FULL",
+      "use_inherit_rotation": true,
+      "use_local_location": true,
+      "use_relative_parent": false,
+      "use_deform": true,
+      "roll": -2.2636919021606445,
+      "edit_head": [
+        -0.49381664395332336,
+        -0.0012950808741152287,
+        0.9536727666854858
+      ],
+      "edit_tail": [
+        -0.507507860660553,
+        -0.001727880910038948,
+        0.9420535564422607
+      ],
+      "pose": 1
+    },
+    "薬指３.R": {
+      "parent": "薬指２.R",
+      "tail": [
+        -0.5194963812828064,
+        -0.0033036209642887115,
+        0.9326031804084778
+      ],
+      "matrix": [
+        -0.615785539150238,
+        -0.781185507774353,
+        0.10274885594844818,
+        -0.507507860660553,
+        -0.035613346844911575,
+        -0.10267698764801025,
+        -0.9940770864486694,
+        -0.0017278853338211775,
+        0.7871087193489075,
+        -0.6157972812652588,
+        0.03540641441941261,
+        0.9420535564422607,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "use_connect": false,
+      "inherit_scale": "FULL",
+      "use_inherit_rotation": true,
+      "use_local_location": true,
+      "use_relative_parent": false,
+      "use_deform": true,
+      "roll": -2.2741637229919434,
+      "edit_head": [
+        -0.507507860660553,
+        -0.001727880910038948,
+        0.9420535564422607
+      ],
+      "edit_tail": [
+        -0.5194963812828064,
+        -0.0033036209642887115,
+        0.9326031804084778
+      ],
+      "pose": 1
+    },
+    "中指１.R": {
+      "parent": "手首.R",
+      "tail": [
+        -0.4993613362312317,
+        -0.01522184070199728,
+        0.9507823586463928
+      ],
+      "matrix": [
+        -0.6588751673698425,
+        -0.7481966614723206,
+        0.07800854742527008,
+        -0.4730640649795532,
+        -0.14172318577766418,
+        0.021619217470288277,
+        -0.9896702170372009,
+        -0.015981709584593773,
+        0.7387814521789551,
+        -0.6631246209144592,
+        -0.12028110027313232,
+        0.974089503288269,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "use_connect": false,
+      "inherit_scale": "FULL",
+      "use_inherit_rotation": true,
+      "use_local_location": true,
+      "use_relative_parent": false,
+      "use_deform": true,
+      "roll": -2.4382247924804688,
+      "edit_head": [
+        -0.4730640649795532,
+        -0.015981703996658325,
+        0.9740895628929138
+      ],
+      "edit_tail": [
+        -0.4993613362312317,
+        -0.01522184070199728,
+        0.9507823586463928
+      ],
+      "pose": 1
+    },
+    "中指２.R": {
+      "parent": "中指１.R",
+      "tail": [
+        -0.5137645602226257,
+        -0.015395441092550755,
+        0.9382975697517395
+      ],
+      "matrix": [
+        -0.6460752487182617,
+        -0.7556058764457703,
+        0.10791923850774765,
+        -0.4993613362312317,
+        -0.15437710285186768,
+        -0.009107230231165886,
+        -0.9879700541496277,
+        -0.015221847221255302,
+        0.7474987506866455,
+        -0.6549630761146545,
+        -0.11076422035694122,
+        0.950782299041748,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "use_connect": false,
+      "inherit_scale": "FULL",
+      "use_inherit_rotation": true,
+      "use_local_location": true,
+      "use_relative_parent": false,
+      "use_deform": true,
+      "roll": -2.439969778060913,
+      "edit_head": [
+        -0.4993613362312317,
+        -0.01522184070199728,
+        0.9507823586463928
+      ],
+      "edit_tail": [
+        -0.5137645602226257,
+        -0.015395441092550755,
+        0.9382975697517395
+      ],
+      "pose": 1
+    },
+    "中指３.R": {
+      "parent": "中指２.R",
+      "tail": [
+        -0.5269115567207336,
+        -0.01676761731505394,
+        0.9285008311271667
+      ],
+      "matrix": [
+        -0.5650119781494141,
+        -0.7990618348121643,
+        0.20557647943496704,
+        -0.5137645602226257,
+        -0.23445188999176025,
+        -0.08339954912662506,
+        -0.9685437083244324,
+        -0.015395447611808777,
+        0.7910712361335754,
+        -0.5954363942146301,
+        -0.14021974802017212,
+        0.9382975101470947,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "use_connect": false,
+      "inherit_scale": "FULL",
+      "use_inherit_rotation": true,
+      "use_local_location": true,
+      "use_relative_parent": false,
+      "use_deform": true,
+      "roll": -2.4486966133117676,
+      "edit_head": [
+        -0.5137645602226257,
+        -0.015395441092550755,
+        0.9382975697517395
+      ],
+      "edit_tail": [
+        -0.5269115567207336,
+        -0.01676761731505394,
+        0.9285008311271667
+      ],
+      "pose": 1
+    },
+    "人指１.R": {
+      "parent": "手首.R",
+      "tail": [
+        -0.49486038088798523,
+        -0.03147026523947716,
+        0.9511239528656006
+      ],
+      "matrix": [
+        -0.6358926892280579,
+        -0.7635249495506287,
+        0.11256209015846252,
+        -0.47090333700180054,
+        -0.17667315900325775,
+        0.0020356066524982452,
+        -0.9842674136161804,
+        -0.031534142792224884,
+        0.7512837052345276,
+        -0.6457750201225281,
+        -0.13618871569633484,
+        0.9713863730430603,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "use_connect": false,
+      "inherit_scale": "FULL",
+      "use_inherit_rotation": true,
+      "use_local_location": true,
+      "use_relative_parent": false,
+      "use_deform": true,
+      "roll": -2.45044207572937,
+      "edit_head": [
+        -0.47090333700180054,
+        -0.03153413534164429,
+        0.9713863730430603
+      ],
+      "edit_tail": [
+        -0.49486038088798523,
+        -0.03147026523947716,
+        0.9511239528656006
+      ],
+      "pose": 1
+    },
+    "人指２.R": {
+      "parent": "人指１.R",
+      "tail": [
+        -0.5065819621086121,
+        -0.031895074993371964,
+        0.941425621509552
+      ],
+      "matrix": [
+        -0.6219211220741272,
+        -0.770167887210846,
+        0.14161767065525055,
+        -0.49486038088798523,
+        -0.1889517456293106,
+        -0.027912180870771408,
+        -0.9815895557403564,
+        -0.031470272690057755,
+        0.7599416375160217,
+        -0.6372300982475281,
+        -0.1281653344631195,
+        0.9511239528656006,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "use_connect": false,
+      "inherit_scale": "FULL",
+      "use_inherit_rotation": true,
+      "use_local_location": true,
+      "use_relative_parent": false,
+      "use_deform": true,
+      "roll": -2.4521870613098145,
+      "edit_head": [
+        -0.49486038088798523,
+        -0.03147026523947716,
+        0.9511239528656006
+      ],
+      "edit_tail": [
+        -0.5065819621086121,
+        -0.031895074993371964,
+        0.941425621509552
+      ],
+      "pose": 1
+    },
+    "人指３.R": {
+      "parent": "人指２.R",
+      "tail": [
+        -0.518642783164978,
+        -0.03134121745824814,
+        0.9315647482872009
+      ],
+      "matrix": [
+        -0.6273320913314819,
+        -0.773690938949585,
+        0.08863955736160278,
+        -0.5065819621086121,
+        -0.1826467365026474,
+        0.03552946448326111,
+        -0.9825364351272583,
+        -0.03189508244395256,
+        0.757030189037323,
+        -0.6325662136077881,
+        -0.16360080242156982,
+        0.941425621509552,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "use_connect": false,
+      "inherit_scale": "FULL",
+      "use_inherit_rotation": true,
+      "use_local_location": true,
+      "use_relative_parent": false,
+      "use_deform": true,
+      "roll": -2.439969778060913,
+      "edit_head": [
+        -0.5065819621086121,
+        -0.031895074993371964,
+        0.941425621509552
+      ],
+      "edit_tail": [
+        -0.518642783164978,
+        -0.03134121745824814,
+        0.9315647482872009
+      ],
+      "pose": 1
+    },
+    "_dummy_肩C.R": {
+      "parent": "肩P.R",
+      "tail": [
+        -0.01879040151834488,
+        -0.011799202300608158,
+        1.364755392074585
+      ],
+      "matrix": [
+        1.0,
+        -2.328301462739546e-08,
+        -3.231002665415872e-08,
+        -0.01879039965569973,
+        3.552713678800501e-15,
+        -1.164150731369773e-08,
+        -1.0000001192092896,
+        -0.011799194850027561,
+        2.3400261284223234e-08,
+        0.9999998211860657,
+        -2.654266140211803e-08,
+        1.2847552299499512,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "use_connect": false,
+      "inherit_scale": "FULL",
+      "use_inherit_rotation": true,
+      "use_local_location": true,
+      "use_relative_parent": false,
+      "use_deform": false,
+      "roll": 1.3197261949926542e-08,
+      "edit_head": [
+        -0.01879039965569973,
+        -0.011799201369285583,
+        1.2847552299499512
+      ],
+      "edit_tail": [
+        -0.01879040151834488,
+        -0.011799202300608158,
+        1.364755392074585
+      ],
+      "pose": 0
+    },
+    "肩P.L": {
+      "parent": "上半身2",
+      "tail": [
+        0.01879039965569973,
+        -0.011799201369285583,
+        1.3647552728652954
+      ],
+      "matrix": [
+        -7.602141494089665e-08,
+        -1.0592964727607068e-08,
+        -1.0,
+        0.01879039965569973,
+        -1.0000001192092896,
+        -1.1632227364026952e-24,
+        4.371138828673793e-08,
+        -0.011799195781350136,
+        -1.4901161193847656e-08,
+        0.9999998807907104,
+        -1.0710209608078003e-08,
+        1.2847552299499512,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "use_connect": false,
+      "inherit_scale": "FULL",
+      "use_inherit_rotation": true,
+      "use_local_location": true,
+      "use_relative_parent": false,
+      "use_deform": true,
+      "roll": -1.5707963705062866,
+      "edit_head": [
+        0.01879039965569973,
+        -0.011799201369285583,
+        1.2847552299499512
+      ],
+      "edit_tail": [
+        0.01879039965569973,
+        -0.011799201369285583,
+        1.3647552728652954
+      ],
+      "pose": 1
+    },
+    "肩.L": {
+      "parent": "肩P.L",
+      "tail": [
+        0.08748719841241837,
+        -0.010823200456798077,
+        1.2671687602996826
+      ],
+      "matrix": [
+        0.05897553637623787,
+        0.9686673879623413,
+        0.24125832319259644,
+        0.01879039965569973,
+        -0.9826511740684509,
+        0.013762217946350574,
+        0.18495295941829681,
+        -0.011799195781350136,
+        0.17583757638931274,
+        -0.24798017740249634,
+        0.9526735544204712,
+        1.2847552299499512,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "use_connect": false,
+      "inherit_scale": "FULL",
+      "use_inherit_rotation": true,
+      "use_local_location": true,
+      "use_relative_parent": false,
+      "use_deform": true,
+      "roll": 0.06457716226577759,
+      "edit_head": [
+        0.01879039965569973,
+        -0.011799201369285583,
+        1.2847552299499512
+      ],
+      "edit_tail": [
+        0.08748719841241837,
+        -0.010823200456798077,
+        1.2671687602996826
+      ],
+      "pose": 1
+    },
+    "肩C.L": {
+      "parent": "肩.L",
+      "tail": [
+        0.08748719841241837,
+        -0.010823200456798077,
+        1.3471688032150269
+      ],
+      "matrix": [
+        1.0000001192092896,
+        1.4901161193847656e-08,
+        3.725290298461914e-08,
+        0.08748719841241837,
+        1.1920928955078125e-07,
+        0.0,
+        -1.000000238418579,
+        -0.010823194868862629,
+        2.086162567138672e-07,
+        1.0,
+        -1.043081283569336e-07,
+        1.2671687602996826,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "use_connect": false,
+      "inherit_scale": "FULL",
+      "use_inherit_rotation": true,
+      "use_local_location": true,
+      "use_relative_parent": false,
+      "use_deform": true,
+      "roll": 6.146726150291215e-08,
+      "edit_head": [
+        0.08748719841241837,
+        -0.010823200456798077,
+        1.2671687602996826
+      ],
+      "edit_tail": [
+        0.08748719841241837,
+        -0.010823200456798077,
+        1.3471688032150269
+      ],
+      "pose": 1
+    },
+    "腕.L": {
+      "parent": "肩C.L",
+      "tail": [
+        0.26173678040504456,
+        -0.008179201744496822,
+        1.1338367462158203
+      ],
+      "matrix": [
+        -0.052952829748392105,
+        0.794119119644165,
+        0.6054511666297913,
+        0.08748719841241837,
+        -0.9946298003196716,
+        0.012049669399857521,
+        -0.10279490798711777,
+        -0.010823194868862629,
+        -0.08892698585987091,
+        -0.607642650604248,
+        0.7892162799835205,
+        1.2671687602996826,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "use_connect": false,
+      "inherit_scale": "FULL",
+      "use_inherit_rotation": true,
+      "use_local_location": true,
+      "use_relative_parent": false,
+      "use_deform": true,
+      "roll": 0.7561290264129639,
+      "edit_head": [
+        0.08748719841241837,
+        -0.010823200456798077,
+        1.2671687602996826
+      ],
+      "edit_tail": [
+        0.26173678040504456,
+        -0.008179201744496822,
+        1.1338367462158203
+      ],
+      "pose": 1
+    },
+    "腕捩.L": {
+      "parent": "腕.L",
+      "tail": [
+        0.25554683804512024,
+        -0.004976176656782627,
+        1.138573169708252
+      ],
+      "matrix": [
+        -0.021932803094387054,
+        0.7938737273216248,
+        -0.6076870560646057,
+        0.1920369565486908,
+        0.999618649482727,
+        0.027619950473308563,
+        3.762543201446533e-06,
+        -0.007185767404735088,
+        0.016787387430667877,
+        -0.607454776763916,
+        -0.7941766977310181,
+        1.1871695518493652,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "use_connect": false,
+      "inherit_scale": "FULL",
+      "use_inherit_rotation": true,
+      "use_local_location": true,
+      "use_relative_parent": false,
+      "use_deform": true,
+      "roll": -2.4884443283081055,
+      "edit_head": [
+        0.1920369416475296,
+        -0.007185772527009249,
+        1.1871695518493652
+      ],
+      "edit_tail": [
+        0.25554683804512024,
+        -0.004976176656782627,
+        1.138573169708252
+      ],
+      "pose": 2
+    },
+    "ひじ.L": {
+      "parent": "腕捩.L",
+      "tail": [
+        0.4153392016887665,
+        -0.011682400479912758,
+        1.0171823501586914
+      ],
+      "matrix": [
+        -0.05435436964035034,
+        0.7962391376495361,
+        0.6025354266166687,
+        0.26173681020736694,
+        -0.9976545572280884,
+        -0.01815975084900856,
+        -0.06600002199411392,
+        -0.008179196156561375,
+        -0.04161003977060318,
+        -0.6047091484069824,
+        0.7953585386276245,
+        1.1338367462158203,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "use_connect": false,
+      "inherit_scale": "FULL",
+      "use_inherit_rotation": true,
+      "use_local_location": true,
+      "use_relative_parent": false,
+      "use_deform": true,
+      "roll": 0.715584933757782,
+      "edit_head": [
+        0.26173678040504456,
+        -0.008179201744496822,
+        1.1338367462158203
+      ],
+      "edit_tail": [
+        0.4153392016887665,
+        -0.011682400479912758,
+        1.0171823501586914
+      ],
+      "pose": 1
+    },
+    "手捩.L": {
+      "parent": "ひじ.L",
+      "tail": [
+        0.41759735345840454,
+        -0.011733902618288994,
+        1.0154671669006348
+      ],
+      "matrix": [
+        -0.05435403063893318,
+        0.7962387204170227,
+        0.6025359630584717,
+        0.353898286819458,
+        -0.9976546168327332,
+        -0.018159767612814903,
+        -0.06599939614534378,
+        -0.010281112976372242,
+        -0.041609492152929306,
+        -0.6047096848487854,
+        0.7953581809997559,
+        1.0638439655303955,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "use_connect": false,
+      "inherit_scale": "FULL",
+      "use_inherit_rotation": true,
+      "use_local_location": true,
+      "use_relative_parent": false,
+      "use_deform": true,
+      "roll": 0.7155849933624268,
+      "edit_head": [
+        0.35389822721481323,
+        -0.010281121358275414,
+        1.0638439655303955
+      ],
+      "edit_tail": [
+        0.41759735345840454,
+        -0.011733902618288994,
+        1.0154671669006348
+      ],
+      "pose": 2
+    },
+    "手首.L": {
+      "parent": "手捩.L",
+      "tail": [
+        0.4493096172809601,
+        -0.009775200858712196,
+        0.9891992211341858
+      ],
+      "matrix": [
+        0.6163743138313293,
+        0.7711229920387268,
+        0.15953759849071503,
+        0.41533923149108887,
+        -0.300756573677063,
+        0.04329312592744827,
+        0.9527180790901184,
+        -0.011682393029332161,
+        0.7277556657791138,
+        -0.6352125406265259,
+        0.25860512256622314,
+        1.0171823501586914,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "use_connect": false,
+      "inherit_scale": "FULL",
+      "use_inherit_rotation": true,
+      "use_local_location": true,
+      "use_relative_parent": false,
+      "use_deform": true,
+      "roll": -0.5759586691856384,
+      "edit_head": [
+        0.4153392016887665,
+        -0.011682400479912758,
+        1.0171823501586914
+      ],
+      "edit_tail": [
+        0.4493096172809601,
+        -0.009775200858712196,
+        0.9891992211341858
+      ],
+      "pose": 1
+    },
+    "親指０.L": {
+      "parent": "手首.L",
+      "tail": [
+        0.4387856125831604,
+        -0.046002406626939774,
+        0.9726927876472473
+      ],
+      "matrix": [
+        -0.3073292374610901,
+        0.45552051067352295,
+        0.835493803024292,
+        0.4199272096157074,
+        -0.8031158447265625,
+        -0.5951149463653564,
+        0.029044032096862793,
+        -0.021364793181419373,
+        0.5104445815086365,
+        -0.6620720624923706,
+        0.5487319231033325,
+        1.0001024007797241,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "use_connect": false,
+      "inherit_scale": "FULL",
+      "use_inherit_rotation": true,
+      "use_local_location": true,
+      "use_relative_parent": false,
+      "use_deform": true,
+      "roll": 0.9320060014724731,
+      "edit_head": [
+        0.419927179813385,
+        -0.02136480249464512,
+        1.0001024007797241
+      ],
+      "edit_tail": [
+        0.4387856125831604,
+        -0.046002406626939774,
+        0.9726927876472473
+      ],
+      "pose": 0
+    },
+    "親指１.L": {
+      "parent": "親指０.L",
+      "tail": [
+        0.45083311200141907,
+        -0.05144515261054039,
+        0.9585151672363281
+      ],
+      "matrix": [
+        -0.3902367949485779,
+        0.6214919090270996,
+        0.6793107986450195,
+        0.4387856423854828,
+        -0.9204577207565308,
+        -0.280773788690567,
+        -0.27188998460769653,
+        -0.04600239545106888,
+        0.021754980087280273,
+        -0.7313780188560486,
+        0.6816251277923584,
+        0.9726927876472473,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "use_connect": false,
+      "inherit_scale": "FULL",
+      "use_inherit_rotation": true,
+      "use_local_location": true,
+      "use_relative_parent": false,
+      "use_deform": true,
+      "roll": 1.1536626815795898,
+      "edit_head": [
+        0.4387856125831604,
+        -0.046002406626939774,
+        0.9726927876472473
+      ],
+      "edit_tail": [
+        0.45083311200141907,
+        -0.05144515261054039,
+        0.9585151672363281
+      ],
+      "pose": 1
+    },
+    "親指２.L": {
+      "parent": "親指１.L",
+      "tail": [
+        0.46504104137420654,
+        -0.05817719176411629,
+        0.9436408281326294
+      ],
+      "matrix": [
+        -0.4501338005065918,
+        0.6564591526985168,
+        0.605343759059906,
+        0.45083314180374146,
+        -0.8925831913948059,
+        -0.31104519963264465,
+        -0.3264150321483612,
+        -0.051445141434669495,
+        -0.025989096611738205,
+        -0.6872497200965881,
+        0.7259561419487,
+        0.9585151672363281,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "use_connect": false,
+      "inherit_scale": "FULL",
+      "use_inherit_rotation": true,
+      "use_local_location": true,
+      "use_relative_parent": false,
+      "use_deform": true,
+      "roll": 1.1588987112045288,
+      "edit_head": [
+        0.45083311200141907,
+        -0.05144515261054039,
+        0.9585151672363281
+      ],
+      "edit_tail": [
+        0.46504104137420654,
+        -0.05817719176411629,
+        0.9436408281326294
+      ],
+      "pose": 1
+    },
+    "小指１.L": {
+      "parent": "手首.L",
+      "tail": [
+        0.48310160636901855,
+        0.011723198927938938,
+        0.9567871689796448
+      ],
+      "matrix": [
+        0.6374350190162659,
+        0.7692190408706665,
+        0.0444839745759964,
+        0.46226879954338074,
+        -0.0132407546043396,
+        -0.04678923636674881,
+        0.9988172650337219,
+        0.012990404851734638,
+        0.7703903913497925,
+        -0.6372697353363037,
+        -0.01963987946510315,
+        0.9740463495254517,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "use_connect": false,
+      "inherit_scale": "FULL",
+      "use_inherit_rotation": true,
+      "use_local_location": true,
+      "use_relative_parent": false,
+      "use_deform": true,
+      "roll": -0.8656832575798035,
+      "edit_head": [
+        0.46226876974105835,
+        0.012990398332476616,
+        0.9740464091300964
+      ],
+      "edit_tail": [
+        0.48310160636901855,
+        0.011723198927938938,
+        0.9567871689796448
+      ],
+      "pose": 1
+    },
+    "小指２.L": {
+      "parent": "小指１.L",
+      "tail": [
+        0.4932096004486084,
+        0.011178399436175823,
+        0.9497799277305603
+      ],
+      "matrix": [
+        0.563824474811554,
+        0.8210292458534241,
+        0.08951568603515625,
+        0.48310163617134094,
+        -0.09347526729106903,
+        -0.04425174370408058,
+        0.9946379661560059,
+        0.01172320730984211,
+        0.8205878734588623,
+        -0.5691683292388916,
+        0.051795877516269684,
+        0.956787109375,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "use_connect": false,
+      "inherit_scale": "FULL",
+      "use_inherit_rotation": true,
+      "use_local_location": true,
+      "use_relative_parent": false,
+      "use_deform": true,
+      "roll": -0.8709192276000977,
+      "edit_head": [
+        0.48310160636901855,
+        0.011723198927938938,
+        0.9567871689796448
+      ],
+      "edit_tail": [
+        0.4932096004486084,
+        0.011178399436175823,
+        0.9497799277305603
+      ],
+      "pose": 1
+    },
+    "小指３.L": {
+      "parent": "小指２.L",
+      "tail": [
+        0.5032171607017517,
+        0.009729979559779167,
+        0.9403979778289795
+      ],
+      "matrix": [
+        0.6872448921203613,
+        0.7255091071128845,
+        0.03648494929075241,
+        0.4932096302509308,
+        0.0581464022397995,
+        -0.10500477254390717,
+        0.9927706718444824,
+        0.011178407818078995,
+        0.7240951061248779,
+        -0.6801546812057495,
+        -0.11434951424598694,
+        0.9497798681259155,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "use_connect": false,
+      "inherit_scale": "FULL",
+      "use_inherit_rotation": true,
+      "use_local_location": true,
+      "use_relative_parent": false,
+      "use_deform": true,
+      "roll": -0.8761551976203918,
+      "edit_head": [
+        0.4932096004486084,
+        0.011178399436175823,
+        0.9497799277305603
+      ],
+      "edit_tail": [
+        0.5032171607017517,
+        0.009729979559779167,
+        0.9403979778289795
+      ],
+      "pose": 1
+    },
+    "薬指１.L": {
+      "parent": "手首.L",
+      "tail": [
+        0.49381664395332336,
+        -0.0012950797099620104,
+        0.9536727070808411
+      ],
+      "matrix": [
+        0.6548187136650085,
+        0.7527464628219604,
+        0.06771567463874817,
+        0.4689118266105652,
+        -0.06560856103897095,
+        -0.032642923295497894,
+        0.9973117113113403,
+        -0.00021507171913981438,
+        0.7529330253601074,
+        -0.657500684261322,
+        0.02801157534122467,
+        0.9754263162612915,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "use_connect": false,
+      "inherit_scale": "FULL",
+      "use_inherit_rotation": true,
+      "use_local_location": true,
+      "use_relative_parent": false,
+      "use_deform": true,
+      "roll": -0.7871434092521667,
+      "edit_head": [
+        0.4689117968082428,
+        -0.0002150797809008509,
+        0.9754263162612915
+      ],
+      "edit_tail": [
+        0.49381664395332336,
+        -0.0012950797099620104,
+        0.9536727070808411
+      ],
+      "pose": 1
+    },
+    "薬指２.L": {
+      "parent": "薬指１.L",
+      "tail": [
+        0.5075078010559082,
+        -0.001727879629470408,
+        0.942053496837616
+      ],
+      "matrix": [
+        0.6436458230018616,
+        0.7622198462486267,
+        0.06885610520839691,
+        0.49381667375564575,
+        -0.07808651030063629,
+        -0.024095017462968826,
+        0.9966557621955872,
+        -0.0012950727250427008,
+        0.7613295912742615,
+        -0.6468695998191833,
+        0.04401057958602905,
+        0.9536727070808411,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "use_connect": false,
+      "inherit_scale": "FULL",
+      "use_inherit_rotation": true,
+      "use_local_location": true,
+      "use_relative_parent": false,
+      "use_deform": true,
+      "roll": -0.788888692855835,
+      "edit_head": [
+        0.49381664395332336,
+        -0.0012950797099620104,
+        0.9536727070808411
+      ],
+      "edit_tail": [
+        0.5075078010559082,
+        -0.001727879629470408,
+        0.942053496837616
+      ],
+      "pose": 1
+    },
+    "薬指３.L": {
+      "parent": "薬指２.L",
+      "tail": [
+        0.5194963812828064,
+        -0.0033036195673048496,
+        0.9326028227806091
+      ],
+      "matrix": [
+        0.6050403118133545,
+        0.7811778783798218,
+        0.15390750765800476,
+        0.5075078010559082,
+        -0.1186583936214447,
+        -0.10267546772956848,
+        0.9876126646995544,
+        -0.0017278725281357765,
+        0.7873033285140991,
+        -0.6158074736595154,
+        0.030570682138204575,
+        0.942053496837616,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "use_connect": false,
+      "inherit_scale": "FULL",
+      "use_inherit_rotation": true,
+      "use_local_location": true,
+      "use_relative_parent": false,
+      "use_deform": true,
+      "roll": -0.783652663230896,
+      "edit_head": [
+        0.5075078010559082,
+        -0.001727879629470408,
+        0.942053496837616
+      ],
+      "edit_tail": [
+        0.5194963812828064,
+        -0.0033036195673048496,
+        0.9326028227806091
+      ],
+      "pose": 1
+    },
+    "中指１.L": {
+      "parent": "手首.L",
+      "tail": [
+        0.4993613362312317,
+        -0.01522184070199728,
+        0.9507824778556824
+      ],
+      "matrix": [
+        0.6553962826728821,
+        0.7481957674026489,
+        0.10324309021234512,
+        0.4730640947818756,
+        -0.17960909008979797,
+        0.02161937765777111,
+        0.9835007786750793,
+        -0.015981698408722878,
+        0.7336187362670898,
+        -0.6631258130073547,
+        0.1485520899295807,
+        0.9740896821022034,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "use_connect": false,
+      "inherit_scale": "FULL",
+      "use_inherit_rotation": true,
+      "use_local_location": true,
+      "use_relative_parent": false,
+      "use_deform": true,
+      "roll": -0.6649704575538635,
+      "edit_head": [
+        0.4730640649795532,
+        -0.015981707721948624,
+        0.9740897417068481
+      ],
+      "edit_tail": [
+        0.4993613362312317,
+        -0.01522184070199728,
+        0.9507824778556824
+      ],
+      "pose": 1
+    },
+    "中指２.L": {
+      "parent": "中指１.L",
+      "tail": [
+        0.5137645602226257,
+        -0.015395441092550755,
+        0.938297688961029
+      ],
+      "matrix": [
+        0.6419153213500977,
+        0.755605936050415,
+        0.13040144741535187,
+        0.4993613660335541,
+        -0.18876345455646515,
+        -0.009107228368520737,
+        0.9819806218147278,
+        -0.015221829526126385,
+        0.7431777119636536,
+        -0.6549631953239441,
+        0.13678479194641113,
+        0.9507824182510376,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "use_connect": false,
+      "inherit_scale": "FULL",
+      "use_inherit_rotation": true,
+      "use_local_location": true,
+      "use_relative_parent": false,
+      "use_deform": true,
+      "roll": -0.666715681552887,
+      "edit_head": [
+        0.4993613362312317,
+        -0.01522184070199728,
+        0.9507824778556824
+      ],
+      "edit_tail": [
+        0.5137645602226257,
+        -0.015395441092550755,
+        0.938297688961029
+      ],
+      "pose": 1
+    },
+    "中指３.L": {
+      "parent": "中指２.L",
+      "tail": [
+        0.5269115567207336,
+        -0.01676761917769909,
+        0.9285004138946533
+      ],
+      "matrix": [
+        0.5586914420127869,
+        0.7990463376045227,
+        0.2222362756729126,
+        0.5137645602226257,
+        -0.26305702328681946,
+        -0.08339805901050568,
+        0.9611692428588867,
+        -0.01539542991667986,
+        0.7865526080131531,
+        -0.5954574942588806,
+        0.16360102593898773,
+        0.9382976293563843,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "use_connect": false,
+      "inherit_scale": "FULL",
+      "use_inherit_rotation": true,
+      "use_local_location": true,
+      "use_relative_parent": false,
+      "use_deform": true,
+      "roll": -0.6632250547409058,
+      "edit_head": [
+        0.5137645602226257,
+        -0.015395441092550755,
+        0.938297688961029
+      ],
+      "edit_tail": [
+        0.5269115567207336,
+        -0.01676761917769909,
+        0.9285004138946533
+      ],
+      "pose": 1
+    },
+    "人指１.L": {
+      "parent": "手首.L",
+      "tail": [
+        0.49486038088798523,
+        -0.031470268964767456,
+        0.9511243104934692
+      ],
+      "matrix": [
+        0.6375837326049805,
+        0.7635238766670227,
+        0.1025594025850296,
+        0.4709033966064453,
+        -0.16119001805782318,
+        0.00203540176153183,
+        0.986921489238739,
+        -0.03153412416577339,
+        0.7533292174339294,
+        -0.6457762718200684,
+        0.12437024712562561,
+        0.9713867902755737,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "use_connect": false,
+      "inherit_scale": "FULL",
+      "use_inherit_rotation": true,
+      "use_local_location": true,
+      "use_relative_parent": false,
+      "use_deform": true,
+      "roll": -0.7068583369255066,
+      "edit_head": [
+        0.47090333700180054,
+        -0.03153413534164429,
+        0.9713867902755737
+      ],
+      "edit_tail": [
+        0.49486038088798523,
+        -0.031470268964767456,
+        0.9511243104934692
+      ],
+      "pose": 1
+    },
+    "人指２.L": {
+      "parent": "人指１.L",
+      "tail": [
+        0.5065820217132568,
+        -0.031895071268081665,
+        0.9414259195327759
+      ],
+      "matrix": [
+        0.6224123239517212,
+        0.7701675891876221,
+        0.13944528996944427,
+        0.49486044049263,
+        -0.1855243444442749,
+        -0.027911536395549774,
+        0.9822433590888977,
+        -0.03147025778889656,
+        0.7603840231895447,
+        -0.637230396270752,
+        0.12551243603229523,
+        0.9511243104934692,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "use_connect": false,
+      "inherit_scale": "FULL",
+      "use_inherit_rotation": true,
+      "use_local_location": true,
+      "use_relative_parent": false,
+      "use_deform": true,
+      "roll": -0.6928956508636475,
+      "edit_head": [
+        0.49486038088798523,
+        -0.031470268964767456,
+        0.9511243104934692
+      ],
+      "edit_tail": [
+        0.5065820217132568,
+        -0.031895071268081665,
+        0.9414259195327759
+      ],
+      "pose": 1
+    },
+    "人指３.L": {
+      "parent": "人指２.L",
+      "tail": [
+        0.518642783164978,
+        -0.03134122118353844,
+        0.9315651655197144
+      ],
+      "matrix": [
+        0.6265318393707275,
+        0.7736930847167969,
+        0.09411255270242691,
+        0.5065820813179016,
+        -0.19121800363063812,
+        0.03552926331758499,
+        0.9809045195579529,
+        -0.03189506009221077,
+        0.7555751800537109,
+        -0.6325634121894836,
+        0.1702043116092682,
+        0.9414259195327759,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "use_connect": false,
+      "inherit_scale": "FULL",
+      "use_inherit_rotation": true,
+      "use_local_location": true,
+      "use_relative_parent": false,
+      "use_deform": true,
+      "roll": -0.6928955912590027,
+      "edit_head": [
+        0.5065820217132568,
+        -0.031895071268081665,
+        0.9414259195327759
+      ],
+      "edit_tail": [
+        0.518642783164978,
+        -0.03134122118353844,
+        0.9315651655197144
+      ],
+      "pose": 1
+    },
+    "_dummy_肩C.L": {
+      "parent": "肩P.L",
+      "tail": [
+        0.01879040151834488,
+        -0.011799202300608158,
+        1.364755392074585
+      ],
+      "matrix": [
+        1.0,
+        2.32830164037523e-08,
+        -3.231002665415872e-08,
+        0.01879039965569973,
+        3.552713678800501e-15,
+        -1.164150731369773e-08,
+        -1.0000001192092896,
+        -0.011799195781350136,
+        -2.3165767970567686e-08,
+        0.9999998211860657,
+        -2.6542666731188547e-08,
+        1.2847552299499512,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "use_connect": false,
+      "inherit_scale": "FULL",
+      "use_inherit_rotation": true,
+      "use_local_location": true,
+      "use_relative_parent": false,
+      "use_deform": false,
+      "roll": 5.976329475743114e-08,
+      "edit_head": [
+        0.01879039965569973,
+        -0.011799201369285583,
+        1.2847552299499512
+      ],
+      "edit_tail": [
+        0.01879040151834488,
+        -0.011799202300608158,
+        1.364755392074585
+      ],
+      "pose": 0
+    },
+    "_shadow_肩C.R": {
+      "parent": "上半身2",
+      "tail": [
+        -0.01879040151834488,
+        -0.011799202300608158,
+        1.364755392074585
+      ],
+      "matrix": [
+        1.0,
+        -4.039528533894554e-08,
+        -2.8827745524040438e-08,
+        -0.01879039965569973,
+        3.057060382616328e-09,
+        -1.4901160305669237e-08,
+        -1.0000001192092896,
+        -0.011799195781350136,
+        4.960092780947889e-08,
+        0.9999997615814209,
+        -1.4901160305669237e-08,
+        1.2847552299499512,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "use_connect": false,
+      "inherit_scale": "FULL",
+      "use_inherit_rotation": true,
+      "use_local_location": true,
+      "use_relative_parent": false,
+      "use_deform": false,
+      "roll": 2.621499461952226e-09,
+      "edit_head": [
+        -0.01879039965569973,
+        -0.011799201369285583,
+        1.2847552299499512
+      ],
+      "edit_tail": [
+        -0.01879040151834488,
+        -0.011799202300608158,
+        1.364755392074585
+      ],
+      "pose": 0
+    },
+    "_shadow_肩C.L": {
+      "parent": "上半身2",
+      "tail": [
+        0.01879040151834488,
+        -0.011799202300608158,
+        1.364755392074585
+      ],
+      "matrix": [
+        1.0,
+        1.9209355883731405e-08,
+        -3.218856292619421e-08,
+        0.01879039965569973,
+        3.538183079854207e-10,
+        -2.9802322387695312e-08,
+        -1.0000001192092896,
+        -0.011799195781350136,
+        -1.0723331556050653e-08,
+        0.9999997615814209,
+        -2.9802322387695312e-08,
+        1.2847552299499512,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "use_connect": false,
+      "inherit_scale": "FULL",
+      "use_inherit_rotation": true,
+      "use_local_location": true,
+      "use_relative_parent": false,
+      "use_deform": false,
+      "roll": 5.827245175282769e-08,
+      "edit_head": [
+        0.01879039965569973,
+        -0.011799201369285583,
+        1.2847552299499512
+      ],
+      "edit_tail": [
+        0.01879040151834488,
+        -0.011799202300608158,
+        1.364755392074585
+      ],
+      "pose": 0
+    },
+    "下半身": {
+      "parent": "腰",
+      "tail": [
+        0.0004479517228901386,
+        -0.03806712478399277,
+        0.9418798685073853
+      ],
+      "matrix": [
+        0.016887880861759186,
+        0.01146499253809452,
+        -0.99979168176651,
+        -0.00044795876601710916,
+        0.9977046251296997,
+        0.06538984179496765,
+        0.01760244369506836,
+        -0.04317688196897507,
+        0.06557813286781311,
+        -0.9977939128875732,
+        -0.0103343790397048,
+        1.0198506116867065,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "use_connect": false,
+      "inherit_scale": "FULL",
+      "use_inherit_rotation": true,
+      "use_local_location": true,
+      "use_relative_parent": false,
+      "use_deform": true,
+      "roll": -1.5646450519561768,
+      "edit_head": [
+        -0.00044795876601710916,
+        -0.043176889419555664,
+        1.0198506116867065
+      ],
+      "edit_tail": [
+        0.0004479517228901386,
+        -0.03806712478399277,
+        0.9418798685073853
+      ],
+      "pose": 1
+    },
+    "足.R": {
+      "parent": "下半身",
+      "tail": [
+        -0.0777759999036789,
+        -0.0013992047170177102,
+        0.5079823732376099
+      ],
+      "matrix": [
+        -0.014142109081149101,
+        -0.015074660070240498,
+        -0.9997864365577698,
+        -0.07171520590782166,
+        0.9978536367416382,
+        0.06372710317373276,
+        -0.015075672417879105,
+        -0.02702079527080059,
+        0.0639408528804779,
+        -0.9978535175323486,
+        0.01414105948060751,
+        0.9091712236404419,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "use_connect": false,
+      "inherit_scale": "FULL",
+      "use_inherit_rotation": true,
+      "use_local_location": true,
+      "use_relative_parent": false,
+      "use_deform": true,
+      "roll": -1.570797324180603,
+      "edit_head": [
+        -0.07171519845724106,
+        -0.027020804584026337,
+        0.9091712236404419
+      ],
+      "edit_tail": [
+        -0.0777759999036789,
+        -0.0013992047170177102,
+        0.5079823732376099
+      ],
+      "pose": 1
+    },
+    "ひざ.R": {
+      "parent": "足.R",
+      "tail": [
+        -0.08104000240564346,
+        0.0544423945248127,
+        0.06360480934381485
+      ],
+      "matrix": [
+        0.9999529123306274,
+        -0.007287599146366119,
+        -0.00642895745113492,
+        -0.0777759999036789,
+        0.007287607993930578,
+        0.12467864155769348,
+        0.9921706318855286,
+        -0.001399194821715355,
+        -0.00642898166552186,
+        -0.9921705722808838,
+        0.12472595274448395,
+        0.5079823732376099,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "use_connect": false,
+      "inherit_scale": "FULL",
+      "use_inherit_rotation": true,
+      "use_local_location": true,
+      "use_relative_parent": false,
+      "use_deform": true,
+      "roll": 0.0,
+      "edit_head": [
+        -0.0777759999036789,
+        -0.0013992047170177102,
+        0.5079823732376099
+      ],
+      "edit_tail": [
+        -0.08104000240564346,
+        0.0544423945248127,
+        0.06360480934381485
+      ],
+      "pose": 3
+    },
+    "足首.R": {
+      "parent": "ひざ.R",
+      "tail": [
+        -0.08104000240564346,
+        -0.0914384126663208,
+        0.016374409198760986
+      ],
+      "matrix": [
+        -0.00349108106456697,
+        5.587935447692871e-09,
+        -0.9999939799308777,
+        -0.08104000240564346,
+        0.30801716446876526,
+        -0.9513804316520691,
+        -0.0010753851383924484,
+        0.05444241315126419,
+        -0.9513745307922363,
+        -0.30801910161972046,
+        0.0033213277347385883,
+        0.06360474228858948,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "use_connect": false,
+      "inherit_scale": "FULL",
+      "use_inherit_rotation": true,
+      "use_local_location": true,
+      "use_relative_parent": false,
+      "use_deform": true,
+      "roll": -1.5742874145507812,
+      "edit_head": [
+        -0.08104000240564346,
+        0.0544423945248127,
+        0.06360480934381485
+      ],
+      "edit_tail": [
+        -0.08104000240564346,
+        -0.0914384126663208,
+        0.016374409198760986
+      ],
+      "pose": 1
+    },
+    "足.L": {
+      "parent": "下半身",
+      "tail": [
+        0.0777759999036789,
+        -0.0013992047170177102,
+        0.5079823732376099
+      ],
+      "matrix": [
+        0.014141136780381203,
+        0.015074692666530609,
+        -0.999786376953125,
+        0.07171519845724106,
+        0.9978535771369934,
+        0.06372709572315216,
+        0.015074634924530983,
+        -0.02702079340815544,
+        0.06394083797931671,
+        -0.9978533983230591,
+        -0.014141161926090717,
+        0.9091712236404419,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "use_connect": false,
+      "inherit_scale": "FULL",
+      "use_inherit_rotation": true,
+      "use_local_location": true,
+      "use_relative_parent": false,
+      "use_deform": true,
+      "roll": -1.5707963705062866,
+      "edit_head": [
+        0.07171519845724106,
+        -0.027020804584026337,
+        0.9091712236404419
+      ],
+      "edit_tail": [
+        0.0777759999036789,
+        -0.0013992047170177102,
+        0.5079823732376099
+      ],
+      "pose": 1
+    },
+    "ひざ.L": {
+      "parent": "足.L",
+      "tail": [
+        0.08104000240564346,
+        0.0544423945248127,
+        0.06360480934381485
+      ],
+      "matrix": [
+        0.9999528527259827,
+        0.00728759728372097,
+        0.006429025903344154,
+        0.07777600735425949,
+        -0.007287606131285429,
+        0.12467861920595169,
+        0.9921705722808838,
+        -0.001399194821715355,
+        0.00642898865044117,
+        -0.9921703934669495,
+        0.12472593784332275,
+        0.5079823732376099,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "use_connect": false,
+      "inherit_scale": "FULL",
+      "use_inherit_rotation": true,
+      "use_local_location": true,
+      "use_relative_parent": false,
+      "use_deform": true,
+      "roll": 0.0,
+      "edit_head": [
+        0.0777759999036789,
+        -0.0013992047170177102,
+        0.5079823732376099
+      ],
+      "edit_tail": [
+        0.08104000240564346,
+        0.0544423945248127,
+        0.06360480934381485
+      ],
+      "pose": 3
+    },
+    "足首.L": {
+      "parent": "ひざ.L",
+      "tail": [
+        0.08104000240564346,
+        -0.0914384126663208,
+        0.016374409198760986
+      ],
+      "matrix": [
+        -0.9999986290931702,
+        -4.656612873077393e-10,
+        0.0017455455381423235,
+        0.08104000985622406,
+        -0.0005376958288252354,
+        -0.9513804912567139,
+        -0.3080185055732727,
+        0.054442405700683594,
+        0.001660662703216076,
+        -0.30801910161972046,
+        0.9513786435127258,
+        0.06360477209091187,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "use_connect": false,
+      "inherit_scale": "FULL",
+      "use_inherit_rotation": true,
+      "use_local_location": true,
+      "use_relative_parent": false,
+      "use_deform": true,
+      "roll": 3.1398470401763916,
+      "edit_head": [
+        0.08104000240564346,
+        0.0544423945248127,
+        0.06360480934381485
+      ],
+      "edit_tail": [
+        0.08104000240564346,
+        -0.0914384126663208,
+        0.016374409198760986
+      ],
+      "pose": 1
+    },
+    "足IK親.R": {
+      "parent": "全ての親",
+      "tail": [
+        -0.08104000240564346,
+        0.054442398250103,
+        0.06360480189323425
+      ],
+      "matrix": [
+        1.0,
+        0.0,
+        0.0,
+        -0.08104000240564346,
+        0.0,
+        0.0,
+        -1.0,
+        0.054442398250103,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "use_connect": false,
+      "inherit_scale": "FULL",
+      "use_inherit_rotation": true,
+      "use_local_location": true,
+      "use_relative_parent": false,
+      "use_deform": true,
+      "roll": 0.0,
+      "edit_head": [
+        -0.08104000240564346,
+        0.054442398250103,
+        0.0
+      ],
+      "edit_tail": [
+        -0.08104000240564346,
+        0.054442398250103,
+        0.06360480189323425
+      ],
+      "pose": 0
+    },
+    "足ＩＫ.R": {
+      "parent": "足IK親.R",
+      "tail": [
+        -0.08104000240564346,
+        0.14563199877738953,
+        0.06363119930028915
+      ],
+      "matrix": [
+        0.005236200522631407,
+        -2.9103830456733704e-11,
+        0.9999861121177673,
+        -0.08104000240564346,
+        0.00028947426471859217,
+        0.9999997019767761,
+        -1.6565027181059122e-06,
+        0.054442398250103,
+        -0.9999861717224121,
+        0.0002894781937357038,
+        0.0052362000569701195,
+        0.06360483169555664,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "use_connect": false,
+      "inherit_scale": "FULL",
+      "use_inherit_rotation": true,
+      "use_local_location": true,
+      "use_relative_parent": false,
+      "use_deform": true,
+      "roll": 1.5655601024627686,
+      "edit_head": [
+        -0.08104000240564346,
+        0.054442398250103,
+        0.06360480189323425
+      ],
+      "edit_tail": [
+        -0.08104000240564346,
+        0.14563199877738953,
+        0.06363119930028915
+      ],
+      "pose": 0
+    },
+    "つま先ＩＫ.R": {
+      "parent": "足ＩＫ.R",
+      "tail": [
+        -0.08104000240564346,
+        -0.09118719398975372,
+        -0.04193840175867081
+      ],
+      "matrix": [
+        0.9999997615814209,
+        0.0,
+        -1.199805410578847e-07,
+        -0.08104000240564346,
+        -2.0107790987822227e-08,
+        0.0043075247667729855,
+        0.9999904036521912,
+        -0.0914384052157402,
+        -7.12461769580841e-08,
+        -0.9999905228614807,
+        0.004307525232434273,
+        0.016374416649341583,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "use_connect": false,
+      "inherit_scale": "FULL",
+      "use_inherit_rotation": true,
+      "use_local_location": true,
+      "use_relative_parent": false,
+      "use_deform": true,
+      "roll": 0.0,
+      "edit_head": [
+        -0.08104000240564346,
+        -0.09143839031457901,
+        0.01637439616024494
+      ],
+      "edit_tail": [
+        -0.08104000240564346,
+        -0.09118719398975372,
+        -0.04193840175867081
+      ],
+      "pose": 0
+    },
+    "足IK親.L": {
+      "parent": "全ての親",
+      "tail": [
+        0.08104000240564346,
+        0.054442398250103,
+        0.06360480189323425
+      ],
+      "matrix": [
+        1.0,
+        0.0,
+        0.0,
+        0.08104000240564346,
+        0.0,
+        0.0,
+        -1.0,
+        0.054442398250103,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "use_connect": false,
+      "inherit_scale": "FULL",
+      "use_inherit_rotation": true,
+      "use_local_location": true,
+      "use_relative_parent": false,
+      "use_deform": true,
+      "roll": 0.0,
+      "edit_head": [
+        0.08104000240564346,
+        0.054442398250103,
+        0.0
+      ],
+      "edit_tail": [
+        0.08104000240564346,
+        0.054442398250103,
+        0.06360480189323425
+      ],
+      "pose": 0
+    },
+    "足ＩＫ.L": {
+      "parent": "足IK親.L",
+      "tail": [
+        0.08104000240564346,
+        0.14563199877738953,
+        0.06363119930028915
+      ],
+      "matrix": [
+        -0.9999756217002869,
+        2.2737367544323206e-13,
+        -0.006980988662689924,
+        0.08104000240564346,
+        -2.020844704020419e-06,
+        0.9999996423721313,
+        0.000289330433588475,
+        0.054442398250103,
+        0.0069809891283512115,
+        0.00028947816463187337,
+        -0.9999755024909973,
+        0.06360483169555664,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "use_connect": false,
+      "inherit_scale": "FULL",
+      "use_inherit_rotation": true,
+      "use_local_location": true,
+      "use_relative_parent": false,
+      "use_deform": true,
+      "roll": 3.148573637008667,
+      "edit_head": [
+        0.08104000240564346,
+        0.054442398250103,
+        0.06360480189323425
+      ],
+      "edit_tail": [
+        0.08104000240564346,
+        0.14563199877738953,
+        0.06363119930028915
+      ],
+      "pose": 0
+    },
+    "つま先ＩＫ.L": {
+      "parent": "足ＩＫ.L",
+      "tail": [
+        0.08104000240564346,
+        -0.09118719398975372,
+        -0.04193840175867081
+      ],
+      "matrix": [
+        1.0,
+        1.3969838619232178e-09,
+        1.7644197214394808e-10,
+        0.08104000240564346,
+        2.1648247638950124e-09,
+        0.004307637922465801,
+        0.9999903440475464,
+        -0.091438427567482,
+        0.0,
+        -0.9999904632568359,
+        0.00430767796933651,
+        0.01637442037463188,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "use_connect": false,
+      "inherit_scale": "FULL",
+      "use_inherit_rotation": true,
+      "use_local_location": true,
+      "use_relative_parent": false,
+      "use_deform": true,
+      "roll": 0.0,
+      "edit_head": [
+        0.08104000240564346,
+        -0.09143839031457901,
+        0.01637439616024494
+      ],
+      "edit_tail": [
+        0.08104000240564346,
+        -0.09118719398975372,
+        -0.04193840175867081
+      ],
+      "pose": 0
+    }
+  },
+  "source": {
+    "root": null,
+    "pelvis": "root",
+    "spine_01": "pelvis",
+    "spine_02": "spine_01",
+    "spine_03": "spine_02",
+    "spine_04": "spine_03",
+    "spine_05": "spine_04",
+    "neck_01": "spine_05",
+    "neck_02": "neck_01",
+    "head": "neck_02",
+    "thigh_l": "pelvis",
+    "calf_l": "thigh_l",
+    "foot_l": "calf_l",
+    "ball_l": "foot_l",
+    "clavicle_l": "spine_05",
+    "upperarm_l": "clavicle_l",
+    "lowerarm_l": "upperarm_l",
+    "hand_l": "lowerarm_l",
+    "lowerarm_twist_01_l": "lowerarm_l",
+    "thumb_01_l": "hand_l",
+    "thumb_02_l": "thumb_01_l",
+    "thumb_03_l": "thumb_02_l",
+    "index_metacarpal_l": "hand_l",
+    "index_01_l": "index_metacarpal_l",
+    "index_02_l": "index_01_l",
+    "index_03_l": "index_02_l",
+    "middle_metacarpal_l": "hand_l",
+    "middle_01_l": "middle_metacarpal_l",
+    "middle_02_l": "middle_01_l",
+    "middle_03_l": "middle_02_l",
+    "ring_metacarpal_l": "hand_l",
+    "ring_01_l": "ring_metacarpal_l",
+    "ring_02_l": "ring_01_l",
+    "ring_03_l": "ring_02_l",
+    "pinky_metacarpal_l": "hand_l",
+    "pinky_01_l": "pinky_metacarpal_l",
+    "pinky_02_l": "pinky_01_l",
+    "pinky_03_l": "pinky_02_l",
+    "thigh_r": "pelvis",
+    "calf_r": "thigh_r",
+    "foot_r": "calf_r",
+    "ball_r": "foot_r",
+    "clavicle_r": "spine_05",
+    "upperarm_r": "clavicle_r",
+    "lowerarm_r": "upperarm_r",
+    "hand_r": "lowerarm_r",
+    "lowerarm_twist_01_r": "lowerarm_r",
+    "thumb_01_r": "hand_r",
+    "thumb_02_r": "thumb_01_r",
+    "thumb_03_r": "thumb_02_r",
+    "index_metacarpal_r": "hand_r",
+    "index_01_r": "index_metacarpal_r",
+    "index_02_r": "index_01_r",
+    "index_03_r": "index_02_r",
+    "middle_metacarpal_r": "hand_r",
+    "middle_01_r": "middle_metacarpal_r",
+    "middle_02_r": "middle_01_r",
+    "middle_03_r": "middle_02_r",
+    "ring_metacarpal_r": "hand_r",
+    "ring_01_r": "ring_metacarpal_r",
+    "ring_02_r": "ring_01_r",
+    "ring_03_r": "ring_02_r",
+    "pinky_metacarpal_r": "hand_r",
+    "pinky_01_r": "pinky_metacarpal_r",
+    "pinky_02_r": "pinky_01_r",
+    "pinky_03_r": "pinky_02_r"
+  },
+  "scale": 1.0670143365859985,
+  "solver": "LEGACY",
+  "offsets": {
+    "センター": [
+      0.0,
+      -0.03675052523612976,
+      0.0
+    ],
+    "グルーブ": [
+      0.0,
+      -0.05294127017259598,
+      0.0
+    ],
+    "足ＩＫ.R": [
+      0.08502552658319473,
+      -0.05218201130628586,
+      0.08428321778774261
+    ],
+    "足ＩＫ.L": [
+      0.0842994749546051,
+      -0.05591921508312225,
+      0.0872349813580513
+    ]
+  },
+  "poses": [
+    {
+      "rotation_mode": "QUATERNION",
+      "lock_rotation_w": false,
+      "lock_rotations_4d": true,
+      "lock_location": [
+        false,
+        false,
+        false
+      ],
+      "lock_rotation": [
+        false,
+        false,
+        false
+      ],
+      "lock_scale": [
+        false,
+        false,
+        false
+      ],
+      "ik_stretch": 0.0,
+      "ik_linear_weight": 0.0,
+      "ik_rotation_weight": 0.0,
+      "use_ik_limit_x": false,
+      "lock_ik_x": false,
+      "ik_stiffness_x": 0.0,
+      "ik_min_x": -3.1415927410125732,
+      "ik_max_x": 3.1415927410125732,
+      "use_ik_limit_y": false,
+      "lock_ik_y": false,
+      "ik_stiffness_y": 0.0,
+      "ik_min_y": -3.1415927410125732,
+      "ik_max_y": 3.1415927410125732,
+      "use_ik_limit_z": false,
+      "lock_ik_z": false,
+      "ik_stiffness_z": 0.0,
+      "ik_min_z": -3.1415927410125732,
+      "ik_max_z": 3.1415927410125732
+    },
+    {
+      "rotation_mode": "QUATERNION",
+      "lock_rotation_w": false,
+      "lock_rotations_4d": true,
+      "lock_location": [
+        true,
+        true,
+        true
+      ],
+      "lock_rotation": [
+        false,
+        false,
+        false
+      ],
+      "lock_scale": [
+        false,
+        false,
+        false
+      ],
+      "ik_stretch": 0.0,
+      "ik_linear_weight": 0.0,
+      "ik_rotation_weight": 0.0,
+      "use_ik_limit_x": false,
+      "lock_ik_x": false,
+      "ik_stiffness_x": 0.0,
+      "ik_min_x": -3.1415927410125732,
+      "ik_max_x": 3.1415927410125732,
+      "use_ik_limit_y": false,
+      "lock_ik_y": false,
+      "ik_stiffness_y": 0.0,
+      "ik_min_y": -3.1415927410125732,
+      "ik_max_y": 3.1415927410125732,
+      "use_ik_limit_z": false,
+      "lock_ik_z": false,
+      "ik_stiffness_z": 0.0,
+      "ik_min_z": -3.1415927410125732,
+      "ik_max_z": 3.1415927410125732
+    },
+    {
+      "rotation_mode": "QUATERNION",
+      "lock_rotation_w": false,
+      "lock_rotations_4d": true,
+      "lock_location": [
+        true,
+        true,
+        true
+      ],
+      "lock_rotation": [
+        true,
+        false,
+        true
+      ],
+      "lock_scale": [
+        true,
+        true,
+        true
+      ],
+      "ik_stretch": 0.0,
+      "ik_linear_weight": 0.0,
+      "ik_rotation_weight": 0.0,
+      "use_ik_limit_x": false,
+      "lock_ik_x": false,
+      "ik_stiffness_x": 0.0,
+      "ik_min_x": -3.1415927410125732,
+      "ik_max_x": 3.1415927410125732,
+      "use_ik_limit_y": false,
+      "lock_ik_y": false,
+      "ik_stiffness_y": 0.0,
+      "ik_min_y": -3.1415927410125732,
+      "ik_max_y": 3.1415927410125732,
+      "use_ik_limit_z": false,
+      "lock_ik_z": false,
+      "ik_stiffness_z": 0.0,
+      "ik_min_z": -3.1415927410125732,
+      "ik_max_z": 3.1415927410125732
+    },
+    {
+      "rotation_mode": "QUATERNION",
+      "lock_rotation_w": false,
+      "lock_rotations_4d": true,
+      "lock_location": [
+        true,
+        true,
+        true
+      ],
+      "lock_rotation": [
+        false,
+        false,
+        false
+      ],
+      "lock_scale": [
+        false,
+        false,
+        false
+      ],
+      "ik_stretch": 0.0,
+      "ik_linear_weight": 0.0,
+      "ik_rotation_weight": 0.0,
+      "use_ik_limit_x": true,
+      "lock_ik_x": false,
+      "ik_stiffness_x": 0.0,
+      "ik_min_x": 0.0,
+      "ik_max_x": 3.1415927410125732,
+      "use_ik_limit_y": true,
+      "lock_ik_y": false,
+      "ik_stiffness_y": 0.0,
+      "ik_min_y": 0.0,
+      "ik_max_y": 0.0,
+      "use_ik_limit_z": true,
+      "lock_ik_z": false,
+      "ik_stiffness_z": 0.0,
+      "ik_min_z": 0.0,
+      "ik_max_z": 0.0
+    }
+  ],
+  "names": {
+    "グルーブ": [
+      "Copy Location"
+    ],
+    "腰": [
+      "Copy Rotation"
+    ],
+    "上半身": [
+      "Copy Rotation"
+    ],
+    "上半身2": [
+      "Copy Rotation"
+    ],
+    "首": [
+      "Copy Rotation"
+    ],
+    "頭": [
+      "Copy Rotation"
+    ],
+    "肩.R": [
+      "Copy Rotation"
+    ],
+    "肩C.R": [
+      "mmd_additional_rotation"
+    ],
+    "腕.R": [
+      "Copy Rotation"
+    ],
+    "ひじ.R": [
+      "Copy Rotation"
+    ],
+    "手捩.R": [
+      "Copy Rotation"
+    ],
+    "手首.R": [
+      "Copy Rotation"
+    ],
+    "親指０.R": [
+      "Copy Rotation"
+    ],
+    "親指１.R": [
+      "Copy Rotation"
+    ],
+    "親指２.R": [
+      "Copy Rotation"
+    ],
+    "小指１.R": [
+      "Copy Rotation"
+    ],
+    "小指２.R": [
+      "Copy Rotation"
+    ],
+    "小指３.R": [
+      "Copy Rotation"
+    ],
+    "薬指１.R": [
+      "Copy Rotation"
+    ],
+    "薬指２.R": [
+      "Copy Rotation"
+    ],
+    "薬指３.R": [
+      "Copy Rotation"
+    ],
+    "中指１.R": [
+      "Copy Rotation"
+    ],
+    "中指２.R": [
+      "Copy Rotation"
+    ],
+    "中指３.R": [
+      "Copy Rotation"
+    ],
+    "人指１.R": [
+      "Copy Rotation"
+    ],
+    "人指２.R": [
+      "Copy Rotation"
+    ],
+    "人指３.R": [
+      "Copy Rotation"
+    ],
+    "肩.L": [
+      "Copy Rotation"
+    ],
+    "肩C.L": [
+      "mmd_additional_rotation"
+    ],
+    "腕.L": [
+      "Copy Rotation"
+    ],
+    "ひじ.L": [
+      "Copy Rotation"
+    ],
+    "手捩.L": [
+      "Copy Rotation"
+    ],
+    "手首.L": [
+      "Copy Rotation"
+    ],
+    "親指０.L": [
+      "Copy Rotation"
+    ],
+    "親指１.L": [
+      "Copy Rotation"
+    ],
+    "親指２.L": [
+      "Copy Rotation"
+    ],
+    "小指１.L": [
+      "Copy Rotation"
+    ],
+    "小指２.L": [
+      "Copy Rotation"
+    ],
+    "小指３.L": [
+      "Copy Rotation"
+    ],
+    "薬指１.L": [
+      "Copy Rotation"
+    ],
+    "薬指２.L": [
+      "Copy Rotation"
+    ],
+    "薬指３.L": [
+      "Copy Rotation"
+    ],
+    "中指１.L": [
+      "Copy Rotation"
+    ],
+    "中指２.L": [
+      "Copy Rotation"
+    ],
+    "中指３.L": [
+      "Copy Rotation"
+    ],
+    "人指１.L": [
+      "Copy Rotation"
+    ],
+    "人指２.L": [
+      "Copy Rotation"
+    ],
+    "人指３.L": [
+      "Copy Rotation"
+    ],
+    "_shadow_肩C.R": [
+      "mmd_tools_at_dummy"
+    ],
+    "_shadow_肩C.L": [
+      "mmd_tools_at_dummy"
+    ],
+    "下半身": [
+      "Copy Rotation"
+    ],
+    "足.R": [
+      "Copy Rotation"
+    ],
+    "ひざ.R": [
+      "IK",
+      "mmd_ik_limit_override"
+    ],
+    "足首.R": [
+      "IK",
+      "Copy Rotation"
+    ],
+    "足.L": [
+      "Copy Rotation"
+    ],
+    "ひざ.L": [
+      "IK",
+      "mmd_ik_limit_override"
+    ],
+    "足首.L": [
+      "IK",
+      "Copy Rotation"
+    ],
+    "足ＩＫ.R": [
+      "Copy Location",
+      "Copy Rotation"
+    ],
+    "つま先ＩＫ.R": [
+      "Copy Location",
+      "Copy Rotation"
+    ],
+    "足ＩＫ.L": [
+      "Copy Location",
+      "Copy Rotation"
+    ],
+    "つま先ＩＫ.L": [
+      "Copy Location",
+      "Copy Rotation"
+    ]
+  },
+  "foot_lengths": {
+    "足首.L": 0.15333595469431888,
+    "足首.R": 0.15333595469431888
+  }
+}
